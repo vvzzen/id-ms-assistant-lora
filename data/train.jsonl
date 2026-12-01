@@ -1,0 +1,400 @@
+{"id": "train-jkt-082", "style": "jakarta_slang", "text": "mau dengerin Bernadya, puterin dong", "label": {"intent": "play_music", "query": "Bernadya"}}
+{"id": "train-msa-027", "style": "malay", "text": "Ingatkan saya untuk telefon ayah pukul 9 malam.", "label": {"intent": "set_reminder", "task": "telefon ayah", "time": "21:00"}}
+{"id": "train-msa-014", "style": "malay", "text": "Set pemasa 10 minit.", "label": {"intent": "set_timer", "duration_seconds": 600}}
+{"id": "train-msa-004", "style": "malay", "text": "Tolong kejutkan saya pukul tujuh setengah pagi.", "label": {"intent": "set_alarm", "time": "07:30"}}
+{"id": "train-jkt-008", "style": "jakarta_slang", "text": "pasangin alarm jam 12 siang buat makan siang", "label": {"intent": "set_alarm", "time": "12:00", "label": "makan siang"}}
+{"id": "train-cs-017", "style": "code_switch", "text": "countdown 60 seconds please", "label": {"intent": "set_timer", "duration_seconds": 60}}
+{"id": "train-cs-066", "style": "code_switch", "text": "weather Surabaya besok gimana?", "label": {"intent": "get_weather", "location": "Surabaya", "date": "tomorrow"}}
+{"id": "train-cs-002", "style": "code_switch", "text": "wake me up at 6.30 besok", "label": {"intent": "set_alarm", "time": "06:30", "date": "tomorrow"}}
+{"id": "train-cs-065", "style": "code_switch", "text": "what's the weather hari ini?", "label": {"intent": "get_weather", "date": "today"}}
+{"id": "train-cs-063", "style": "code_switch", "text": "video call sama tim marketing", "label": {"intent": "make_call", "contact": "tim marketing", "call_type": "video"}}
+{"id": "train-jkt-043", "style": "jakarta_slang", "text": "sms abang gw, suruh jemput di halte", "label": {"intent": "send_message", "recipient": "abang", "message": "jemput di halte", "app": "sms"}}
+{"id": "train-fid-051", "style": "formal_id", "text": "Mohon kirim pesan WhatsApp kepada Nenek bahwa kami berangkat sore ini.", "label": {"intent": "send_message", "recipient": "Nenek", "message": "kami berangkat sore ini", "app": "whatsapp"}}
+{"id": "train-jkt-031", "style": "jakarta_slang", "text": "jangan lupa ingetin gue nelpon nyokap jam 5 sore", "label": {"intent": "set_reminder", "task": "nelpon nyokap", "time": "17:00"}}
+{"id": "train-cs-001", "style": "code_switch", "text": "set alarm jam 5 pagi please", "label": {"intent": "set_alarm", "time": "05:00"}}
+{"id": "train-fid-084", "style": "formal_id", "text": "Mainkan lagu Laskar Pelangi.", "label": {"intent": "play_music", "query": "Laskar Pelangi"}}
+{"id": "train-fid-006", "style": "formal_id", "text": "Setel alarm pukul setengah tujuh pagi pada hari Rabu.", "label": {"intent": "set_alarm", "time": "06:30", "date": "wednesday"}}
+{"id": "train-msa-037", "style": "malay", "text": "Ingatkan saya ambil ubat darah tinggi pukul 8 pagi esok.", "label": {"intent": "set_reminder", "task": "ambil ubat darah tinggi", "time": "08:00", "date": "tomorrow"}}
+{"id": "train-cs-073", "style": "code_switch", "text": "perlu bawa umbrella gak hari ini?", "label": {"intent": "get_weather", "date": "today"}}
+{"id": "train-jkt-093", "style": "jakarta_slang", "text": "navigasiin ke PIK naik mobil", "label": {"intent": "navigate", "destination": "PIK", "mode": "driving"}}
+{"id": "train-jkt-059", "style": "jakarta_slang", "text": "telpon temen gw si Jojo", "label": {"intent": "make_call", "contact": "Jojo"}}
+{"id": "train-cs-032", "style": "code_switch", "text": "ingetin gw to renew passport hari Senin", "label": {"intent": "set_reminder", "task": "renew passport", "date": "monday"}}
+{"id": "train-cs-035", "style": "code_switch", "text": "remind me to water the plants", "label": {"intent": "set_reminder", "task": "water the plants"}}
+{"id": "train-fid-046", "style": "formal_id", "text": "Tolong kirimkan pesan kepada suami saya: makan malam sudah siap.", "label": {"intent": "send_message", "recipient": "suami", "message": "makan malam sudah siap"}}
+{"id": "train-cs-077", "style": "code_switch", "text": "play some jazz dong", "label": {"intent": "play_music", "query": "jazz"}}
+{"id": "train-jkt-097", "style": "jakarta_slang", "text": "anterin ke Pasar Senen naik motor ya", "label": {"intent": "navigate", "destination": "Pasar Senen", "mode": "motorcycle"}}
+{"id": "train-msa-017", "style": "malay", "text": "Kira undur 30 saat.", "label": {"intent": "set_timer", "duration_seconds": 30}}
+{"id": "train-fid-045", "style": "formal_id", "text": "Kirim pesan LINE ke Kevin: selamat ulang tahun.", "label": {"intent": "send_message", "recipient": "Kevin", "message": "selamat ulang tahun", "app": "line"}}
+{"id": "train-fid-087", "style": "formal_id", "text": "Mainkan lagu Rayuan Pulau Kelapa.", "label": {"intent": "play_music", "query": "Rayuan Pulau Kelapa"}}
+{"id": "train-fid-031", "style": "formal_id", "text": "Saya perlu diingatkan untuk mengirim laporan keuangan hari Jumat pukul 4 sore.", "label": {"intent": "set_reminder", "task": "mengirim laporan keuangan", "time": "16:00", "date": "friday"}}
+{"id": "train-msa-053", "style": "malay", "text": "Telefon ayah saya.", "label": {"intent": "make_call", "contact": "ayah"}}
+{"id": "train-fid-027", "style": "formal_id", "text": "Ingatkan saya untuk menelepon Ibu pukul 7 malam.", "label": {"intent": "set_reminder", "task": "menelepon Ibu", "time": "19:00"}}
+{"id": "train-msa-035", "style": "malay", "text": "Ingatkan saya pergi kenduri kahwin sepupu hari Sabtu.", "label": {"intent": "set_reminder", "task": "pergi kenduri kahwin sepupu", "date": "saturday"}}
+{"id": "train-cs-010", "style": "code_switch", "text": "tolong set alarm for 11 pm tonight", "label": {"intent": "set_alarm", "time": "23:00", "date": "today"}}
+{"id": "train-cs-100", "style": "code_switch", "text": "navigate ke Stasiun Jatinegara pake KRL", "label": {"intent": "navigate", "destination": "Stasiun Jatinegara", "mode": "transit"}}
+{"id": "train-msa-022", "style": "malay", "text": "Mulakan pemasa 25 minit.", "label": {"intent": "set_timer", "duration_seconds": 1500}}
+{"id": "train-jkt-005", "style": "jakarta_slang", "text": "setel alarm jam 3 sore buat jemput adek", "label": {"intent": "set_alarm", "time": "15:00", "label": "jemput adek"}}
+{"id": "train-fid-059", "style": "formal_id", "text": "Tolong sambungkan telepon ke Bu Wati.", "label": {"intent": "make_call", "contact": "Bu Wati"}}
+{"id": "train-msa-013", "style": "malay", "text": "Tolong set penggera pukul 7 pagi hari Sabtu.", "label": {"intent": "set_alarm", "time": "07:00", "date": "saturday"}}
+{"id": "train-cs-043", "style": "code_switch", "text": "kirim text ke Andre: thanks for today bro", "label": {"intent": "send_message", "recipient": "Andre", "message": "thanks for today bro"}}
+{"id": "train-cs-024", "style": "code_switch", "text": "set timer 35 menit buat workout", "label": {"intent": "set_timer", "duration_seconds": 2100, "label": "workout"}}
+{"id": "train-msa-074", "style": "malay", "text": "Suhu di Kuching sekarang berapa?", "label": {"intent": "get_weather", "location": "Kuching"}}
+{"id": "train-cs-004", "style": "code_switch", "text": "set alarm jam 9 malem buat call client", "label": {"intent": "set_alarm", "time": "21:00", "label": "call client"}}
+{"id": "train-fid-057", "style": "formal_id", "text": "Saya ingin menelepon Dokter Rina.", "label": {"intent": "make_call", "contact": "Dokter Rina"}}
+{"id": "train-cs-009", "style": "code_switch", "text": "alarm lusa jam 6 am", "label": {"intent": "set_alarm", "time": "06:00", "date": "day_after_tomorrow"}}
+{"id": "train-msa-097", "style": "malay", "text": "Tunjukkan laluan ke Universiti Malaya dengan pengangkutan awam.", "label": {"intent": "navigate", "destination": "Universiti Malaya", "mode": "transit"}}
+{"id": "train-msa-058", "style": "malay", "text": "Telefon Kak Ngah sekarang.", "label": {"intent": "make_call", "contact": "Kak Ngah"}}
+{"id": "train-cs-086", "style": "code_switch", "text": "play K-pop playlist buat nyetir", "label": {"intent": "play_music", "query": "K-pop playlist"}}
+{"id": "train-fid-081", "style": "formal_id", "text": "Mainkan album Bintang di Surga.", "label": {"intent": "play_music", "query": "album Bintang di Surga"}}
+{"id": "train-cs-068", "style": "code_switch", "text": "cek forecast buat Saturday", "label": {"intent": "get_weather", "date": "saturday"}}
+{"id": "train-cs-052", "style": "code_switch", "text": "send message ke Steven bilang aku udah transfer", "label": {"intent": "send_message", "recipient": "Steven", "message": "aku udah transfer"}}
+{"id": "train-jkt-003", "style": "jakarta_slang", "text": "pasang alarm setengah 6 dong", "label": {"intent": "set_alarm", "time": "05:30"}}
+{"id": "train-msa-072", "style": "malay", "text": "Bagaimana cuaca di Ipoh lusa?", "label": {"intent": "get_weather", "location": "Ipoh", "date": "day_after_tomorrow"}}
+{"id": "train-msa-062", "style": "malay", "text": "Mulakan panggilan video dengan isteri saya.", "label": {"intent": "make_call", "contact": "isteri", "call_type": "video"}}
+{"id": "train-fid-066", "style": "formal_id", "text": "Seperti apa cuaca di Medan besok?", "label": {"intent": "get_weather", "location": "Medan", "date": "tomorrow"}}
+{"id": "train-jkt-073", "style": "jakarta_slang", "text": "cuaca di Kemang hari ini gimana sih", "label": {"intent": "get_weather", "location": "Kemang", "date": "today"}}
+{"id": "train-jkt-006", "style": "jakarta_slang", "text": "alarm hari Kamis jam 6 pagi dong", "label": {"intent": "set_alarm", "time": "06:00", "date": "thursday"}}
+{"id": "train-jkt-027", "style": "jakarta_slang", "text": "ingetin gw minum obat jam 8 malem", "label": {"intent": "set_reminder", "task": "minum obat", "time": "20:00"}}
+{"id": "train-jkt-077", "style": "jakarta_slang", "text": "puterin lagu Kangen Band dong", "label": {"intent": "play_music", "query": "Kangen Band"}}
+{"id": "train-cs-018", "style": "code_switch", "text": "timer 2 jam buat charging laptop", "label": {"intent": "set_timer", "duration_seconds": 7200, "label": "charging laptop"}}
+{"id": "train-msa-094", "style": "malay", "text": "Bawa saya balik ke rumah.", "label": {"intent": "navigate", "destination": "rumah"}}
+{"id": "train-cs-069", "style": "code_switch", "text": "bakal hujan gak tomorrow di Bogor?", "label": {"intent": "get_weather", "location": "Bogor", "date": "tomorrow"}}
+{"id": "train-jkt-074", "style": "jakarta_slang", "text": "Sabtu ujan gak ya, mau ke pantai", "label": {"intent": "get_weather", "date": "saturday"}}
+{"id": "train-fid-047", "style": "formal_id", "text": "Kirim WhatsApp ke grup keluarga bahwa saya sudah sampai di Medan.", "label": {"intent": "send_message", "recipient": "grup keluarga", "message": "saya sudah sampai di Medan", "app": "whatsapp"}}
+{"id": "train-fid-007", "style": "formal_id", "text": "Tolong bangunkan saya jam 5 sore nanti.", "label": {"intent": "set_alarm", "time": "17:00"}}
+{"id": "train-jkt-057", "style": "jakarta_slang", "text": "tolong telponin ayang gw", "label": {"intent": "make_call", "contact": "ayang"}}
+{"id": "train-msa-059", "style": "malay", "text": "Buat panggilan video dengan keluarga di kampung.", "label": {"intent": "make_call", "contact": "keluarga di kampung", "call_type": "video"}}
+{"id": "train-jkt-067", "style": "jakarta_slang", "text": "panas banget gak di Tangerang sekarang?", "label": {"intent": "get_weather", "location": "Tangerang"}}
+{"id": "train-msa-065", "style": "malay", "text": "Cuaca hari ini macam mana?", "label": {"intent": "get_weather", "date": "today"}}
+{"id": "train-cs-099", "style": "code_switch", "text": "take me home dong", "label": {"intent": "navigate", "destination": "home"}}
+{"id": "train-jkt-066", "style": "jakarta_slang", "text": "cuaca Jakarta besok gimana?", "label": {"intent": "get_weather", "location": "Jakarta", "date": "tomorrow"}}
+{"id": "train-msa-064", "style": "malay", "text": "Hubungi Puan Siew Lan melalui telefon.", "label": {"intent": "make_call", "contact": "Puan Siew Lan"}}
+{"id": "train-cs-095", "style": "code_switch", "text": "go to Kemang by car please", "label": {"intent": "navigate", "destination": "Kemang", "mode": "driving"}}
+{"id": "train-msa-077", "style": "malay", "text": "Mainkan lagu Sudirman.", "label": {"intent": "play_music", "query": "Sudirman"}}
+{"id": "train-cs-007", "style": "code_switch", "text": "alarm jam 10 pagi on Friday ya", "label": {"intent": "set_alarm", "time": "10:00", "date": "friday"}}
+{"id": "train-fid-088", "style": "formal_id", "text": "Putar lagu Sempurna dari Andra and The Backbone.", "label": {"intent": "play_music", "query": "Sempurna Andra and The Backbone"}}
+{"id": "train-msa-063", "style": "malay", "text": "Telefon abang Fadzil.", "label": {"intent": "make_call", "contact": "abang Fadzil"}}
+{"id": "train-jkt-028", "style": "jakarta_slang", "text": "ntar ingetin gue angkat jemuran ya", "label": {"intent": "set_reminder", "task": "angkat jemuran"}}
+{"id": "train-jkt-025", "style": "jakarta_slang", "text": "setel timer dua jam ya buat ngecas motor listrik", "label": {"intent": "set_timer", "duration_seconds": 7200, "label": "ngecas motor listrik"}}
+{"id": "train-msa-023", "style": "malay", "text": "Tolong pasang pemasa 2 jam.", "label": {"intent": "set_timer", "duration_seconds": 7200}}
+{"id": "train-cs-053", "style": "code_switch", "text": "call Papa dong", "label": {"intent": "make_call", "contact": "Papa"}}
+{"id": "train-cs-060", "style": "code_switch", "text": "vidcall my parents", "label": {"intent": "make_call", "contact": "parents", "call_type": "video"}}
+{"id": "train-jkt-039", "style": "jakarta_slang", "text": "hari ini jam 3 sore ingetin gw jemput Bima", "label": {"intent": "set_reminder", "task": "jemput Bima", "time": "15:00", "date": "today"}}
+{"id": "train-msa-056", "style": "malay", "text": "Tolong telefon pejabat.", "label": {"intent": "make_call", "contact": "pejabat"}}
+{"id": "train-msa-083", "style": "malay", "text": "Mainkan lagu Balik Kampung.", "label": {"intent": "play_music", "query": "Balik Kampung"}}
+{"id": "train-cs-061", "style": "code_switch", "text": "call Dr. Sarah", "label": {"intent": "make_call", "contact": "Dr. Sarah"}}
+{"id": "train-msa-025", "style": "malay", "text": "Kira undur seminit.", "label": {"intent": "set_timer", "duration_seconds": 60}}
+{"id": "train-fid-005", "style": "formal_id", "text": "Saya ingin alarm berbunyi pukul 9 malam.", "label": {"intent": "set_alarm", "time": "21:00"}}
+{"id": "train-cs-028", "style": "code_switch", "text": "reminder buat bayar credit card tomorrow", "label": {"intent": "set_reminder", "task": "bayar credit card", "date": "tomorrow"}}
+{"id": "train-msa-095", "style": "malay", "text": "Navigasi ke Mid Valley naik motosikal.", "label": {"intent": "navigate", "destination": "Mid Valley", "mode": "motorcycle"}}
+{"id": "train-jkt-089", "style": "jakarta_slang", "text": "anterin gw ke Senayan", "label": {"intent": "navigate", "destination": "Senayan"}}
+{"id": "train-msa-100", "style": "malay", "text": "Saya nak pergi Pasar Seni, tunjukkan jalan kaki.", "label": {"intent": "navigate", "destination": "Pasar Seni", "mode": "walking"}}
+{"id": "train-msa-015", "style": "malay", "text": "Tetapkan pemasa lima minit untuk goreng telur.", "label": {"intent": "set_timer", "duration_seconds": 300, "label": "goreng telur"}}
+{"id": "train-fid-025", "style": "formal_id", "text": "Pasang timer 4 menit untuk memasak telur setengah matang.", "label": {"intent": "set_timer", "duration_seconds": 240, "label": "memasak telur setengah matang"}}
+{"id": "train-msa-061", "style": "malay", "text": "Tolong telefon kawan saya Danial.", "label": {"intent": "make_call", "contact": "Danial"}}
+{"id": "train-jkt-011", "style": "jakarta_slang", "text": "bangunin gw Sabtu jam 8 pagi", "label": {"intent": "set_alarm", "time": "08:00", "date": "saturday"}}
+{"id": "train-msa-054", "style": "malay", "text": "Hubungi Encik Razak.", "label": {"intent": "make_call", "contact": "Encik Razak"}}
+{"id": "train-fid-060", "style": "formal_id", "text": "Lakukan panggilan suara kepada Yudi.", "label": {"intent": "make_call", "contact": "Yudi", "call_type": "voice"}}
+{"id": "train-jkt-017", "style": "jakarta_slang", "text": "timer setengah jam dong", "label": {"intent": "set_timer", "duration_seconds": 1800}}
+{"id": "train-msa-033", "style": "malay", "text": "Ingatkan saya minum air pukul 3 petang.", "label": {"intent": "set_reminder", "task": "minum air", "time": "15:00"}}
+{"id": "train-msa-032", "style": "malay", "text": "Peringatkan saya hantar kereta ke bengkel hari Isnin.", "label": {"intent": "set_reminder", "task": "hantar kereta ke bengkel", "date": "monday"}}
+{"id": "train-cs-057", "style": "code_switch", "text": "facetime Jessica dong", "label": {"intent": "make_call", "contact": "Jessica", "call_type": "video"}}
+{"id": "train-fid-098", "style": "formal_id", "text": "Rute tercepat ke Bandara Juanda dengan mengemudi.", "label": {"intent": "navigate", "destination": "Bandara Juanda", "mode": "driving"}}
+{"id": "train-fid-021", "style": "formal_id", "text": "Tolong atur timer setengah jam.", "label": {"intent": "set_timer", "duration_seconds": 1800}}
+{"id": "train-fid-054", "style": "formal_id", "text": "Hubungi Pak Bambang.", "label": {"intent": "make_call", "contact": "Pak Bambang"}}
+{"id": "train-msa-078", "style": "malay", "text": "Pasang lagu Gemilang.", "label": {"intent": "play_music", "query": "Gemilang"}}
+{"id": "train-fid-032", "style": "formal_id", "text": "Ingatkan saya membayar cicilan motor lusa.", "label": {"intent": "set_reminder", "task": "membayar cicilan motor", "date": "day_after_tomorrow"}}
+{"id": "train-msa-002", "style": "malay", "text": "Set penggera pukul 6.30 pagi esok.", "label": {"intent": "set_alarm", "time": "06:30", "date": "tomorrow"}}
+{"id": "train-jkt-048", "style": "jakarta_slang", "text": "chat ayang, bilang gw kangen", "label": {"intent": "send_message", "recipient": "ayang", "message": "gw kangen"}}
+{"id": "train-msa-040", "style": "malay", "text": "Hantar mesej kepada Amir, katakan saya lambat sikit.", "label": {"intent": "send_message", "recipient": "Amir", "message": "saya lambat sikit"}}
+{"id": "train-jkt-079", "style": "jakarta_slang", "text": "puterin lagu Ada Band yang Manusia Bodoh", "label": {"intent": "play_music", "query": "Ada Band Manusia Bodoh"}}
+{"id": "train-fid-069", "style": "formal_id", "text": "Berapa suhu di Semarang sekarang?", "label": {"intent": "get_weather", "location": "Semarang"}}
+{"id": "train-msa-007", "style": "malay", "text": "Set jam loceng pukul 4.30 pagi untuk sahur.", "label": {"intent": "set_alarm", "time": "04:30", "label": "sahur"}}
+{"id": "train-cs-071", "style": "code_switch", "text": "how's the weather di Singapore lusa?", "label": {"intent": "get_weather", "location": "Singapore", "date": "day_after_tomorrow"}}
+{"id": "train-fid-001", "style": "formal_id", "text": "Pasang alarm pukul 04.00 untuk sahur.", "label": {"intent": "set_alarm", "time": "04:00", "label": "sahur"}}
+{"id": "train-jkt-045", "style": "jakarta_slang", "text": "chat grup kelas, kasih tau tugasnya dikumpul Senin", "label": {"intent": "send_message", "recipient": "grup kelas", "message": "tugasnya dikumpul Senin"}}
+{"id": "train-msa-087", "style": "malay", "text": "Mainkan lagu-lagu Yuna.", "label": {"intent": "play_music", "query": "Yuna"}}
+{"id": "train-cs-094", "style": "code_switch", "text": "route ke Senayan City pake MRT", "label": {"intent": "navigate", "destination": "Senayan City", "mode": "transit"}}
+{"id": "train-jkt-056", "style": "jakarta_slang", "text": "telpon Bang Rizal sekarang ya", "label": {"intent": "make_call", "contact": "Bang Rizal"}}
+{"id": "train-msa-081", "style": "malay", "text": "Mainkan lagu Isabella dari Search.", "label": {"intent": "play_music", "query": "Isabella Search"}}
+{"id": "train-fid-035", "style": "formal_id", "text": "Ingatkan saya untuk mengembalikan buku perpustakaan hari Senin.", "label": {"intent": "set_reminder", "task": "mengembalikan buku perpustakaan", "date": "monday"}}
+{"id": "train-jkt-069", "style": "jakarta_slang", "text": "cuacanya gimana hari Senin?", "label": {"intent": "get_weather", "date": "monday"}}
+{"id": "train-jkt-062", "style": "jakarta_slang", "text": "vidcall kakak gw dong", "label": {"intent": "make_call", "contact": "kakak", "call_type": "video"}}
+{"id": "train-jkt-058", "style": "jakarta_slang", "text": "vc si Putri dong", "label": {"intent": "make_call", "contact": "Putri", "call_type": "video"}}
+{"id": "train-fid-052", "style": "formal_id", "text": "Kirim pesan kepada tim proyek: presentasi diundur ke hari Kamis.", "label": {"intent": "send_message", "recipient": "tim proyek", "message": "presentasi diundur ke hari Kamis"}}
+{"id": "train-msa-069", "style": "malay", "text": "Cuaca di Melaka hari Sabtu?", "label": {"intent": "get_weather", "location": "Melaka", "date": "saturday"}}
+{"id": "train-jkt-063", "style": "jakarta_slang", "text": "telpon tukang galon langganan", "label": {"intent": "make_call", "contact": "tukang galon langganan"}}
+{"id": "train-fid-015", "style": "formal_id", "text": "Pasang pengatur waktu 30 menit untuk tidur siang.", "label": {"intent": "set_timer", "duration_seconds": 1800, "label": "tidur siang"}}
+{"id": "train-fid-011", "style": "formal_id", "text": "Bangunkan saya pukul 12 malam untuk menonton pertandingan.", "label": {"intent": "set_alarm", "time": "00:00", "label": "menonton pertandingan"}}
+{"id": "train-jkt-094", "style": "jakarta_slang", "text": "ke Ancol naik busway gimana?", "label": {"intent": "navigate", "destination": "Ancol", "mode": "transit"}}
+{"id": "train-fid-042", "style": "formal_id", "text": "Kirimkan SMS ke Kakak: jangan lupa beli roti.", "label": {"intent": "send_message", "recipient": "Kakak", "message": "jangan lupa beli roti", "app": "sms"}}
+{"id": "train-msa-029", "style": "malay", "text": "Tolong ingatkan saya ambil baju di dobi pukul 5 petang.", "label": {"intent": "set_reminder", "task": "ambil baju di dobi", "time": "17:00"}}
+{"id": "train-msa-010", "style": "malay", "text": "Pasang penggera pukul 5 petang untuk ambil anak.", "label": {"intent": "set_alarm", "time": "17:00", "label": "ambil anak"}}
+{"id": "train-fid-024", "style": "formal_id", "text": "Mohon setel pengatur waktu dua menit.", "label": {"intent": "set_timer", "duration_seconds": 120}}
+{"id": "train-cs-047", "style": "code_switch", "text": "telegram ke Yosua: file-nya udah aku upload", "label": {"intent": "send_message", "recipient": "Yosua", "message": "file-nya udah aku upload", "app": "telegram"}}
+{"id": "train-fid-028", "style": "formal_id", "text": "Buat pengingat membeli obat besok pagi pukul 8.", "label": {"intent": "set_reminder", "task": "membeli obat", "time": "08:00", "date": "tomorrow"}}
+{"id": "train-fid-004", "style": "formal_id", "text": "Atur alarm pukul 14.30 untuk rapat mingguan.", "label": {"intent": "set_alarm", "time": "14:30", "label": "rapat mingguan"}}
+{"id": "train-msa-046", "style": "malay", "text": "WhatsApp mak saya: mak, saya dah makan.", "label": {"intent": "send_message", "recipient": "mak", "message": "mak, saya dah makan", "app": "whatsapp"}}
+{"id": "train-cs-089", "style": "code_switch", "text": "navigate ke Pacific Place", "label": {"intent": "navigate", "destination": "Pacific Place"}}
+{"id": "train-jkt-053", "style": "jakarta_slang", "text": "telpon nyokap dong", "label": {"intent": "make_call", "contact": "nyokap"}}
+{"id": "train-msa-044", "style": "malay", "text": "Hantar Telegram kepada kumpulan projek bahawa slaid sudah siap.", "label": {"intent": "send_message", "recipient": "kumpulan projek", "message": "slaid sudah siap", "app": "telegram"}}
+{"id": "train-jkt-070", "style": "jakarta_slang", "text": "cek cuaca dong", "label": {"intent": "get_weather"}}
+{"id": "train-msa-042", "style": "malay", "text": "Tolong mesej Kak Long, beritahu kenduri mula pukul 12.", "label": {"intent": "send_message", "recipient": "Kak Long", "message": "kenduri mula pukul 12"}}
+{"id": "train-jkt-046", "style": "jakarta_slang", "text": "kirimin telegram ke Ojan: bro, link-nya udah gw kirim", "label": {"intent": "send_message", "recipient": "Ojan", "message": "bro, link-nya udah gw kirim", "app": "telegram"}}
+{"id": "train-msa-093", "style": "malay", "text": "Tunjukkan arah ke stesen MRT terdekat dengan berjalan kaki.", "label": {"intent": "navigate", "destination": "stesen MRT terdekat", "mode": "walking"}}
+{"id": "train-jkt-071", "style": "jakarta_slang", "text": "lusa cerah gak di Puncak?", "label": {"intent": "get_weather", "location": "Puncak", "date": "day_after_tomorrow"}}
+{"id": "train-fid-077", "style": "formal_id", "text": "Putar lagu Indonesia Raya.", "label": {"intent": "play_music", "query": "Indonesia Raya"}}
+{"id": "train-msa-080", "style": "malay", "text": "Main lagu Ella.", "label": {"intent": "play_music", "query": "Ella"}}
+{"id": "train-jkt-085", "style": "jakarta_slang", "text": "puterin campursari dong", "label": {"intent": "play_music", "query": "campursari"}}
+{"id": "train-msa-001", "style": "malay", "text": "Kejutkan saya pukul 5 pagi.", "label": {"intent": "set_alarm", "time": "05:00"}}
+{"id": "train-jkt-081", "style": "jakarta_slang", "text": "puterin Pamungkas", "label": {"intent": "play_music", "query": "Pamungkas"}}
+{"id": "train-msa-005", "style": "malay", "text": "Penggera pukul 2 petang hari Selasa.", "label": {"intent": "set_alarm", "time": "14:00", "date": "tuesday"}}
+{"id": "train-fid-030", "style": "formal_id", "text": "Ingatkan saya rapat tim pukul 10.30.", "label": {"intent": "set_reminder", "task": "rapat tim", "time": "10:30"}}
+{"id": "train-jkt-096", "style": "jakarta_slang", "text": "arahin gue ke rumah Mpok Ijah", "label": {"intent": "navigate", "destination": "rumah Mpok Ijah"}}
+{"id": "train-jkt-041", "style": "jakarta_slang", "text": "chat Mira, bilangin gue gak jadi dateng", "label": {"intent": "send_message", "recipient": "Mira", "message": "gue gak jadi dateng"}}
+{"id": "train-cs-031", "style": "code_switch", "text": "remind me to call Mom tonight jam 8", "label": {"intent": "set_reminder", "task": "call Mom", "time": "20:00", "date": "today"}}
+{"id": "train-jkt-001", "style": "jakarta_slang", "text": "bangunin gw jam 5 pagi ya", "label": {"intent": "set_alarm", "time": "05:00"}}
+{"id": "train-jkt-047", "style": "jakarta_slang", "text": "wa ke Mbak Sri, bilang cuciannya udah kering", "label": {"intent": "send_message", "recipient": "Mbak Sri", "message": "cuciannya udah kering", "app": "whatsapp"}}
+{"id": "train-fid-050", "style": "formal_id", "text": "Kirim pesan ke Fajar: terima kasih atas bantuannya.", "label": {"intent": "send_message", "recipient": "Fajar", "message": "terima kasih atas bantuannya"}}
+{"id": "train-jkt-013", "style": "jakarta_slang", "text": "bangunin gue ntar jam 2 siang", "label": {"intent": "set_alarm", "time": "14:00"}}
+{"id": "train-jkt-034", "style": "jakarta_slang", "text": "ingetin gw ultah Dinda hari Jumat", "label": {"intent": "set_reminder", "task": "ultah Dinda", "date": "friday"}}
+{"id": "train-fid-062", "style": "formal_id", "text": "Mulai panggilan video dengan tim pemasaran.", "label": {"intent": "make_call", "contact": "tim pemasaran", "call_type": "video"}}
+{"id": "train-msa-039", "style": "malay", "text": "Tolong ingatkan saya telefon pejabat cukai hari Khamis pukul 11 pagi.", "label": {"intent": "set_reminder", "task": "telefon pejabat cukai", "time": "11:00", "date": "thursday"}}
+{"id": "train-cs-054", "style": "code_switch", "text": "video call Mama please", "label": {"intent": "make_call", "contact": "Mama", "call_type": "video"}}
+{"id": "train-fid-055", "style": "formal_id", "text": "Lakukan panggilan video ke Kakek.", "label": {"intent": "make_call", "contact": "Kakek", "call_type": "video"}}
+{"id": "train-cs-021", "style": "code_switch", "text": "set timer one hour please", "label": {"intent": "set_timer", "duration_seconds": 3600}}
+{"id": "train-cs-003", "style": "code_switch", "text": "alarm for 7 am hari Senin dong", "label": {"intent": "set_alarm", "time": "07:00", "date": "monday"}}
+{"id": "train-msa-066", "style": "malay", "text": "Adakah hujan di Shah Alam petang ini?", "label": {"intent": "get_weather", "location": "Shah Alam", "date": "today"}}
+{"id": "train-cs-088", "style": "code_switch", "text": "play some indie Indonesia", "label": {"intent": "play_music", "query": "indie Indonesia"}}
+{"id": "train-jkt-023", "style": "jakarta_slang", "text": "bentar, timer 7 menit dong", "label": {"intent": "set_timer", "duration_seconds": 420}}
+{"id": "train-cs-070", "style": "code_switch", "text": "weather update dong", "label": {"intent": "get_weather"}}
+{"id": "train-fid-039", "style": "formal_id", "text": "Ingatkan saya untuk menjemput Ayah di stasiun pukul setengah enam sore.", "label": {"intent": "set_reminder", "task": "menjemput Ayah di stasiun", "time": "17:30"}}
+{"id": "train-fid-064", "style": "formal_id", "text": "Lakukan telepon suara ke Bu Sinta.", "label": {"intent": "make_call", "contact": "Bu Sinta", "call_type": "voice"}}
+{"id": "train-msa-019", "style": "malay", "text": "Tetapkan pemasa 15 minit untuk rehat.", "label": {"intent": "set_timer", "duration_seconds": 900, "label": "rehat"}}
+{"id": "train-cs-056", "style": "code_switch", "text": "tolong call Ko Hendra", "label": {"intent": "make_call", "contact": "Ko Hendra"}}
+{"id": "train-jkt-040", "style": "jakarta_slang", "text": "wa si Bayu bilang gw udah di depan", "label": {"intent": "send_message", "recipient": "Bayu", "message": "gw udah di depan", "app": "whatsapp"}}
+{"id": "train-fid-043", "style": "formal_id", "text": "Kirim pesan Telegram kepada Pak Joko bahwa rapat dimulai pukul sembilan.", "label": {"intent": "send_message", "recipient": "Pak Joko", "message": "rapat dimulai pukul sembilan", "app": "telegram"}}
+{"id": "train-fid-083", "style": "formal_id", "text": "Saya ingin mendengarkan lagu Iwan Fals.", "label": {"intent": "play_music", "query": "Iwan Fals"}}
+{"id": "train-fid-013", "style": "formal_id", "text": "Alarm pukul 16.45 untuk berangkat ke stasiun.", "label": {"intent": "set_alarm", "time": "16:45", "label": "berangkat ke stasiun"}}
+{"id": "train-fid-034", "style": "formal_id", "text": "Tolong ingatkan saya minum vitamin pukul 6 pagi besok.", "label": {"intent": "set_reminder", "task": "minum vitamin", "time": "06:00", "date": "tomorrow"}}
+{"id": "train-cs-074", "style": "code_switch", "text": "weather forecast Yogya for Monday", "label": {"intent": "get_weather", "location": "Yogya", "date": "monday"}}
+{"id": "train-jkt-037", "style": "jakarta_slang", "text": "ingetin gw balikin duit Riko besok", "label": {"intent": "set_reminder", "task": "balikin duit Riko", "date": "tomorrow"}}
+{"id": "train-cs-050", "style": "code_switch", "text": "WA ke driver Gojek, bilang I'm at the lobby", "label": {"intent": "send_message", "recipient": "driver Gojek", "message": "I'm at the lobby", "app": "whatsapp"}}
+{"id": "train-cs-019", "style": "code_switch", "text": "set a timer for 10 menit, lagi bikin pasta", "label": {"intent": "set_timer", "duration_seconds": 600, "label": "bikin pasta"}}
+{"id": "train-msa-006", "style": "malay", "text": "Kejutkan saya lusa pukul 6 pagi.", "label": {"intent": "set_alarm", "time": "06:00", "date": "day_after_tomorrow"}}
+{"id": "train-jkt-086", "style": "jakarta_slang", "text": "setel lagunya Rossa yang Tegar", "label": {"intent": "play_music", "query": "Rossa Tegar"}}
+{"id": "train-jkt-050", "style": "jakarta_slang", "text": "wa nyokap: mah, gw makan di luar", "label": {"intent": "send_message", "recipient": "nyokap", "message": "mah, gw makan di luar", "app": "whatsapp"}}
+{"id": "train-jkt-014", "style": "jakarta_slang", "text": "timer 5 menit dong", "label": {"intent": "set_timer", "duration_seconds": 300}}
+{"id": "train-jkt-026", "style": "jakarta_slang", "text": "timer semenit aja", "label": {"intent": "set_timer", "duration_seconds": 60}}
+{"id": "train-fid-093", "style": "formal_id", "text": "Tolong pandu saya ke Pantai Kuta.", "label": {"intent": "navigate", "destination": "Pantai Kuta"}}
+{"id": "train-fid-026", "style": "formal_id", "text": "Atur timer 50 menit untuk belajar.", "label": {"intent": "set_timer", "duration_seconds": 3000, "label": "belajar"}}
+{"id": "train-fid-033", "style": "formal_id", "text": "Buat pengingat untuk mengambil paket di kantor pos.", "label": {"intent": "set_reminder", "task": "mengambil paket di kantor pos"}}
+{"id": "train-fid-089", "style": "formal_id", "text": "Tunjukkan arah ke Kebun Raya Bogor.", "label": {"intent": "navigate", "destination": "Kebun Raya Bogor"}}
+{"id": "train-fid-009", "style": "formal_id", "text": "Buat alarm pukul 11 siang dengan nama jemput adik.", "label": {"intent": "set_alarm", "time": "11:00", "label": "jemput adik"}}
+{"id": "train-msa-008", "style": "malay", "text": "Tetapkan penggera pukul 9 pagi hari Ahad.", "label": {"intent": "set_alarm", "time": "09:00", "date": "sunday"}}
+{"id": "train-msa-045", "style": "malay", "text": "Beritahu Farah melalui mesej yang saya tunggu di stesen LRT.", "label": {"intent": "send_message", "recipient": "Farah", "message": "saya tunggu di stesen LRT"}}
+{"id": "train-msa-071", "style": "malay", "text": "Perlu bawa payung tak esok?", "label": {"intent": "get_weather", "date": "tomorrow"}}
+{"id": "train-fid-078", "style": "formal_id", "text": "Mainkan lagu dari Noah.", "label": {"intent": "play_music", "query": "Noah"}}
+{"id": "train-msa-016", "style": "malay", "text": "Pasang pemasa setengah jam.", "label": {"intent": "set_timer", "duration_seconds": 1800}}
+{"id": "train-msa-060", "style": "malay", "text": "Hubungi doktor Kamal.", "label": {"intent": "make_call", "contact": "doktor Kamal"}}
+{"id": "train-msa-051", "style": "malay", "text": "Hantar SMS kepada Pak Cik Rahman: selamat hari raya.", "label": {"intent": "send_message", "recipient": "Pak Cik Rahman", "message": "selamat hari raya", "app": "sms"}}
+{"id": "train-fid-095", "style": "formal_id", "text": "Navigasi ke Universitas Indonesia dengan mobil.", "label": {"intent": "navigate", "destination": "Universitas Indonesia", "mode": "driving"}}
+{"id": "train-fid-029", "style": "formal_id", "text": "Tolong ingatkan saya menyiram tanaman hari Selasa.", "label": {"intent": "set_reminder", "task": "menyiram tanaman", "date": "tuesday"}}
+{"id": "train-fid-014", "style": "formal_id", "text": "Setel timer lima menit.", "label": {"intent": "set_timer", "duration_seconds": 300}}
+{"id": "train-msa-049", "style": "malay", "text": "Hantar WhatsApp kepada Zul: jom main badminton petang ni.", "label": {"intent": "send_message", "recipient": "Zul", "message": "jom main badminton petang ni", "app": "whatsapp"}}
+{"id": "train-cs-049", "style": "code_switch", "text": "send a LINE message ke Michelle: see you at the cafe", "label": {"intent": "send_message", "recipient": "Michelle", "message": "see you at the cafe", "app": "line"}}
+{"id": "train-jkt-012", "style": "jakarta_slang", "text": "alarm jam 7 malem buat sholat isya", "label": {"intent": "set_alarm", "time": "19:00", "label": "sholat isya"}}
+{"id": "train-jkt-036", "style": "jakarta_slang", "text": "ingetin gue servis motor hari Sabtu jam 9 pagi", "label": {"intent": "set_reminder", "task": "servis motor", "time": "09:00", "date": "saturday"}}
+{"id": "train-fid-075", "style": "formal_id", "text": "Apakah saya perlu membawa payung besok?", "label": {"intent": "get_weather", "date": "tomorrow"}}
+{"id": "train-cs-081", "style": "code_switch", "text": "play lagu-lagu Coldplay please", "label": {"intent": "play_music", "query": "Coldplay"}}
+{"id": "train-msa-088", "style": "malay", "text": "Pasang lagu Jerat Percintaan oleh Siti Nurhaliza.", "label": {"intent": "play_music", "query": "Jerat Percintaan Siti Nurhaliza"}}
+{"id": "train-cs-023", "style": "code_switch", "text": "start countdown 5 menit", "label": {"intent": "set_timer", "duration_seconds": 300}}
+{"id": "train-cs-075", "style": "code_switch", "text": "rain gak di Tangsel tonight?", "label": {"intent": "get_weather", "location": "Tangsel", "date": "today"}}
+{"id": "train-jkt-024", "style": "jakarta_slang", "text": "timer 25 menit buat ngerjain skripsi", "label": {"intent": "set_timer", "duration_seconds": 1500, "label": "ngerjain skripsi"}}
+{"id": "train-msa-086", "style": "malay", "text": "Saya nak dengar lagu Sampai Syurga, tolong mainkan.", "label": {"intent": "play_music", "query": "Sampai Syurga"}}
+{"id": "train-fid-049", "style": "formal_id", "text": "Kirim SMS ke Pak Satpam: gerbang belakang belum dikunci.", "label": {"intent": "send_message", "recipient": "Pak Satpam", "message": "gerbang belakang belum dikunci", "app": "sms"}}
+{"id": "train-fid-079", "style": "formal_id", "text": "Putarkan musik jazz.", "label": {"intent": "play_music", "query": "jazz"}}
+{"id": "train-jkt-099", "style": "jakarta_slang", "text": "arahin ke kampus dong", "label": {"intent": "navigate", "destination": "kampus"}}
+{"id": "train-jkt-068", "style": "jakarta_slang", "text": "besok di Bogor ujan gak ya?", "label": {"intent": "get_weather", "location": "Bogor", "date": "tomorrow"}}
+{"id": "train-msa-076", "style": "malay", "text": "Hujan tak malam ni di Cyberjaya?", "label": {"intent": "get_weather", "location": "Cyberjaya", "date": "today"}}
+{"id": "train-jkt-054", "style": "jakarta_slang", "text": "telponin si Bagas", "label": {"intent": "make_call", "contact": "Bagas"}}
+{"id": "train-fid-012", "style": "formal_id", "text": "Setel alarm pukul delapan pagi hari Minggu.", "label": {"intent": "set_alarm", "time": "08:00", "date": "sunday"}}
+{"id": "train-jkt-095", "style": "jakarta_slang", "text": "gw mau ke Sarinah jalan kaki, arahin dong", "label": {"intent": "navigate", "destination": "Sarinah", "mode": "walking"}}
+{"id": "train-fid-018", "style": "formal_id", "text": "Mulai timer 20 detik.", "label": {"intent": "set_timer", "duration_seconds": 20}}
+{"id": "train-cs-014", "style": "code_switch", "text": "set timer 15 minutes dong", "label": {"intent": "set_timer", "duration_seconds": 900}}
+{"id": "train-jkt-018", "style": "jakarta_slang", "text": "pasangin timer 2 menit, lagi seduh kopi", "label": {"intent": "set_timer", "duration_seconds": 120, "label": "seduh kopi"}}
+{"id": "train-jkt-002", "style": "jakarta_slang", "text": "alarm jam 7 besok, jangan sampe gw telat", "label": {"intent": "set_alarm", "time": "07:00", "date": "tomorrow"}}
+{"id": "train-cs-008", "style": "code_switch", "text": "set an alarm jam 12 siang for lunch", "label": {"intent": "set_alarm", "time": "12:00", "label": "lunch"}}
+{"id": "train-fid-010", "style": "formal_id", "text": "Mohon aktifkan alarm pukul 03.45 hari Jumat.", "label": {"intent": "set_alarm", "time": "03:45", "date": "friday"}}
+{"id": "train-cs-039", "style": "code_switch", "text": "remind me jam 1 siang buat lunch meeting", "label": {"intent": "set_reminder", "task": "lunch meeting", "time": "13:00"}}
+{"id": "train-fid-090", "style": "formal_id", "text": "Navigasi ke Rumah Sakit Cipto Mangunkusumo.", "label": {"intent": "navigate", "destination": "Rumah Sakit Cipto Mangunkusumo"}}
+{"id": "train-jkt-065", "style": "jakarta_slang", "text": "ujan gak hari ini?", "label": {"intent": "get_weather", "date": "today"}}
+{"id": "train-fid-053", "style": "formal_id", "text": "Telepon Ibu.", "label": {"intent": "make_call", "contact": "Ibu"}}
+{"id": "train-cs-084", "style": "code_switch", "text": "play Mahalini dong", "label": {"intent": "play_music", "query": "Mahalini"}}
+{"id": "train-fid-074", "style": "formal_id", "text": "Informasikan cuaca saat ini.", "label": {"intent": "get_weather"}}
+{"id": "train-msa-057", "style": "malay", "text": "Panggil Siti melalui panggilan suara.", "label": {"intent": "make_call", "contact": "Siti", "call_type": "voice"}}
+{"id": "train-cs-085", "style": "code_switch", "text": "play lagu Sial by Mahalini", "label": {"intent": "play_music", "query": "Sial Mahalini"}}
+{"id": "train-jkt-098", "style": "jakarta_slang", "text": "jalan ke Kota Kasablanka gimana? gw bawa mobil", "label": {"intent": "navigate", "destination": "Kota Kasablanka", "mode": "driving"}}
+{"id": "train-cs-040", "style": "code_switch", "text": "send a WA ke Jessica: I'm on my way", "label": {"intent": "send_message", "recipient": "Jessica", "message": "I'm on my way", "app": "whatsapp"}}
+{"id": "train-cs-055", "style": "code_switch", "text": "call my brother sekarang", "label": {"intent": "make_call", "contact": "brother"}}
+{"id": "train-cs-093", "style": "code_switch", "text": "navigate to the nearest pom bensin", "label": {"intent": "navigate", "destination": "nearest pom bensin"}}
+{"id": "train-msa-047", "style": "malay", "text": "Hantar mesej kepada Encik Lim bahawa invois sudah dibayar.", "label": {"intent": "send_message", "recipient": "Encik Lim", "message": "invois sudah dibayar"}}
+{"id": "train-msa-048", "style": "malay", "text": "Mesej adik saya, suruh dia kunci pintu.", "label": {"intent": "send_message", "recipient": "adik", "message": "kunci pintu"}}
+{"id": "train-fid-056", "style": "formal_id", "text": "Tolong teleponkan kantor saya.", "label": {"intent": "make_call", "contact": "kantor"}}
+{"id": "train-cs-015", "style": "code_switch", "text": "timer 3 menit for my tea", "label": {"intent": "set_timer", "duration_seconds": 180, "label": "tea"}}
+{"id": "train-msa-011", "style": "malay", "text": "Kejutkan saya pukul 6 suku pagi hari Khamis.", "label": {"intent": "set_alarm", "time": "06:15", "date": "thursday"}}
+{"id": "train-cs-058", "style": "code_switch", "text": "voice call ke Rangga", "label": {"intent": "make_call", "contact": "Rangga", "call_type": "voice"}}
+{"id": "train-msa-098", "style": "malay", "text": "Bawa saya ke pejabat.", "label": {"intent": "navigate", "destination": "pejabat"}}
+{"id": "train-cs-030", "style": "code_switch", "text": "set reminder: pick up laundry hari Kamis", "label": {"intent": "set_reminder", "task": "pick up laundry", "date": "thursday"}}
+{"id": "train-cs-020", "style": "code_switch", "text": "timer 90 detik buat microwave nasi", "label": {"intent": "set_timer", "duration_seconds": 90, "label": "microwave nasi"}}
+{"id": "train-jkt-090", "style": "jakarta_slang", "text": "arahin ke Stasiun Manggarai naik motor", "label": {"intent": "navigate", "destination": "Stasiun Manggarai", "mode": "motorcycle"}}
+{"id": "train-fid-041", "style": "formal_id", "text": "Tolong kirim WhatsApp ke Bu Ratna: dokumen sudah saya kirim lewat email.", "label": {"intent": "send_message", "recipient": "Bu Ratna", "message": "dokumen sudah saya kirim lewat email", "app": "whatsapp"}}
+{"id": "train-msa-034", "style": "malay", "text": "Tolong ingatkan saya pulangkan buku perpustakaan lusa.", "label": {"intent": "set_reminder", "task": "pulangkan buku perpustakaan", "date": "day_after_tomorrow"}}
+{"id": "train-cs-038", "style": "code_switch", "text": "set a reminder to cek oli motor on Saturday", "label": {"intent": "set_reminder", "task": "cek oli motor", "date": "saturday"}}
+{"id": "train-cs-006", "style": "code_switch", "text": "wake me up jam setengah 8 tomorrow", "label": {"intent": "set_alarm", "time": "07:30", "date": "tomorrow"}}
+{"id": "train-fid-097", "style": "formal_id", "text": "Saya ingin pergi ke Candi Borobudur, tunjukkan jalannya.", "label": {"intent": "navigate", "destination": "Candi Borobudur"}}
+{"id": "train-fid-017", "style": "formal_id", "text": "Atur timer selama 1 jam 15 menit.", "label": {"intent": "set_timer", "duration_seconds": 4500}}
+{"id": "train-msa-091", "style": "malay", "text": "Navigasi ke Hospital Kuala Lumpur dengan kereta.", "label": {"intent": "navigate", "destination": "Hospital Kuala Lumpur", "mode": "driving"}}
+{"id": "train-jkt-007", "style": "jakarta_slang", "text": "bangunin gw besok jam setengah 7", "label": {"intent": "set_alarm", "time": "06:30", "date": "tomorrow"}}
+{"id": "train-jkt-015", "style": "jakarta_slang", "text": "itungin 15 menit ya buat power nap", "label": {"intent": "set_timer", "duration_seconds": 900, "label": "power nap"}}
+{"id": "train-msa-043", "style": "malay", "text": "Hantar SMS kepada Ah Seng: barang dah sampai.", "label": {"intent": "send_message", "recipient": "Ah Seng", "message": "barang dah sampai", "app": "sms"}}
+{"id": "train-msa-099", "style": "malay", "text": "Arah ke Sunway Pyramid, saya naik motor.", "label": {"intent": "navigate", "destination": "Sunway Pyramid", "mode": "motorcycle"}}
+{"id": "train-fid-080", "style": "formal_id", "text": "Tolong putar lagu Kangen dari Dewa 19.", "label": {"intent": "play_music", "query": "Kangen Dewa 19"}}
+{"id": "train-jkt-072", "style": "jakarta_slang", "text": "ntar malem ujan gak di Cibubur?", "label": {"intent": "get_weather", "location": "Cibubur"}}
+{"id": "train-jkt-064", "style": "jakarta_slang", "text": "telponin Mpok Minah ya", "label": {"intent": "make_call", "contact": "Mpok Minah"}}
+{"id": "train-fid-003", "style": "formal_id", "text": "Bangunkan saya pukul tujuh besok.", "label": {"intent": "set_alarm", "time": "07:00", "date": "tomorrow"}}
+{"id": "train-fid-019", "style": "formal_id", "text": "Pasang timer tiga jam untuk ungkep ayam.", "label": {"intent": "set_timer", "duration_seconds": 10800, "label": "ungkep ayam"}}
+{"id": "train-cs-022", "style": "code_switch", "text": "timer 20 menit for meditation", "label": {"intent": "set_timer", "duration_seconds": 1200, "label": "meditation"}}
+{"id": "train-msa-041", "style": "malay", "text": "Hantar WhatsApp kepada isteri saya: saya balik lewat malam ini.", "label": {"intent": "send_message", "recipient": "isteri", "message": "saya balik lewat malam ini", "app": "whatsapp"}}
+{"id": "train-fid-040", "style": "formal_id", "text": "Kirim pesan ke Andi bahwa saya sudah di lobi.", "label": {"intent": "send_message", "recipient": "Andi", "message": "saya sudah di lobi"}}
+{"id": "train-jkt-038", "style": "jakarta_slang", "text": "ingetin gue matiin AC jam 11 malem", "label": {"intent": "set_reminder", "task": "matiin AC", "time": "23:00"}}
+{"id": "train-jkt-055", "style": "jakarta_slang", "text": "vidcall bokap bentar", "label": {"intent": "make_call", "contact": "bokap", "call_type": "video"}}
+{"id": "train-msa-009", "style": "malay", "text": "Bangunkan saya pukul 12 tengah hari.", "label": {"intent": "set_alarm", "time": "12:00"}}
+{"id": "train-fid-063", "style": "formal_id", "text": "Tolong hubungi Paman Agus.", "label": {"intent": "make_call", "contact": "Paman Agus"}}
+{"id": "train-jkt-060", "style": "jakarta_slang", "text": "sambungin telpon ke Pak Ustad", "label": {"intent": "make_call", "contact": "Pak Ustad"}}
+{"id": "train-cs-079", "style": "code_switch", "text": "play Hindia yang Secukupnya", "label": {"intent": "play_music", "query": "Hindia Secukupnya"}}
+{"id": "train-cs-016", "style": "code_switch", "text": "start timer setengah jam", "label": {"intent": "set_timer", "duration_seconds": 1800}}
+{"id": "train-msa-070", "style": "malay", "text": "Semak cuaca sekarang.", "label": {"intent": "get_weather"}}
+{"id": "train-fid-048", "style": "formal_id", "text": "Sampaikan pesan ke Bu Dosen bahwa tugas akan saya kumpulkan besok.", "label": {"intent": "send_message", "recipient": "Bu Dosen", "message": "tugas akan saya kumpulkan besok"}}
+{"id": "train-jkt-076", "style": "jakarta_slang", "text": "cuaca Bandung sekarang dong", "label": {"intent": "get_weather", "location": "Bandung"}}
+{"id": "train-cs-046", "style": "code_switch", "text": "send message to the team group: deadline-nya besok ya guys", "label": {"intent": "send_message", "recipient": "team group", "message": "deadline-nya besok ya guys"}}
+{"id": "train-cs-090", "style": "code_switch", "text": "directions to Stasiun Tebet, jalan kaki aja", "label": {"intent": "navigate", "destination": "Stasiun Tebet", "mode": "walking"}}
+{"id": "train-msa-079", "style": "malay", "text": "Mainkan muzik nasyid.", "label": {"intent": "play_music", "query": "nasyid"}}
+{"id": "train-cs-062", "style": "code_switch", "text": "ring Kak Intan dong", "label": {"intent": "make_call", "contact": "Kak Intan"}}
+{"id": "train-fid-036", "style": "formal_id", "text": "Pasang pengingat pukul 20.00 untuk mengecek kompor.", "label": {"intent": "set_reminder", "task": "mengecek kompor", "time": "20:00"}}
+{"id": "train-fid-086", "style": "formal_id", "text": "Tolong putarkan lagu Ruang Rindu oleh Letto.", "label": {"intent": "play_music", "query": "Ruang Rindu Letto"}}
+{"id": "train-cs-048", "style": "code_switch", "text": "text my bestie, bilang happy birthday", "label": {"intent": "send_message", "recipient": "bestie", "message": "happy birthday"}}
+{"id": "train-fid-058", "style": "formal_id", "text": "Panggil Rahmat melalui video.", "label": {"intent": "make_call", "contact": "Rahmat", "call_type": "video"}}
+{"id": "train-msa-085", "style": "malay", "text": "Mainkan lagu Faizal Tahir.", "label": {"intent": "play_music", "query": "Faizal Tahir"}}
+{"id": "train-fid-085", "style": "formal_id", "text": "Putar musik instrumental.", "label": {"intent": "play_music", "query": "instrumental"}}
+{"id": "train-fid-099", "style": "formal_id", "text": "Tolong arahkan saya ke Pasar Tanah Abang naik KRL.", "label": {"intent": "navigate", "destination": "Pasar Tanah Abang", "mode": "transit"}}
+{"id": "train-jkt-052", "style": "jakarta_slang", "text": "line si Kenzo, tanya jadi nonton gak", "label": {"intent": "send_message", "recipient": "Kenzo", "message": "jadi nonton gak", "app": "line"}}
+{"id": "train-fid-094", "style": "formal_id", "text": "Tunjukkan rute jalan kaki ke Alun-Alun Bandung.", "label": {"intent": "navigate", "destination": "Alun-Alun Bandung", "mode": "walking"}}
+{"id": "train-jkt-075", "style": "jakarta_slang", "text": "perlu bawa payung gak besok?", "label": {"intent": "get_weather", "date": "tomorrow"}}
+{"id": "train-msa-092", "style": "malay", "text": "Macam mana nak ke Batu Caves naik KTM?", "label": {"intent": "navigate", "destination": "Batu Caves", "mode": "transit"}}
+{"id": "train-jkt-084", "style": "jakarta_slang", "text": "puterin lagu-lagu Slank ya", "label": {"intent": "play_music", "query": "Slank"}}
+{"id": "train-fid-020", "style": "formal_id", "text": "Setel pengatur waktu 7 menit untuk merebus mi.", "label": {"intent": "set_timer", "duration_seconds": 420, "label": "merebus mi"}}
+{"id": "train-fid-022", "style": "formal_id", "text": "Hitung mundur 90 detik untuk latihan plank.", "label": {"intent": "set_timer", "duration_seconds": 90, "label": "latihan plank"}}
+{"id": "train-jkt-009", "style": "jakarta_slang", "text": "gw mau bangun jam 4 pagi, alarmin dong", "label": {"intent": "set_alarm", "time": "04:00"}}
+{"id": "train-cs-033", "style": "code_switch", "text": "remind me buat take medicine jam 10 malem", "label": {"intent": "set_reminder", "task": "take medicine", "time": "22:00"}}
+{"id": "train-jkt-022", "style": "jakarta_slang", "text": "pasang timer 3 menit buat mie", "label": {"intent": "set_timer", "duration_seconds": 180, "label": "mie"}}
+{"id": "train-fid-071", "style": "formal_id", "text": "Cek cuaca Malang hari Jumat.", "label": {"intent": "get_weather", "location": "Malang", "date": "friday"}}
+{"id": "train-msa-067", "style": "malay", "text": "Ramalan cuaca Pulau Pinang esok.", "label": {"intent": "get_weather", "location": "Pulau Pinang", "date": "tomorrow"}}
+{"id": "train-jkt-092", "style": "jakarta_slang", "text": "tunjukin jalan ke kosan gw", "label": {"intent": "navigate", "destination": "kosan"}}
+{"id": "train-cs-041", "style": "code_switch", "text": "text Bobby, bilang meetingnya di-cancel", "label": {"intent": "send_message", "recipient": "Bobby", "message": "meetingnya di-cancel"}}
+{"id": "train-jkt-080", "style": "jakarta_slang", "text": "setelin lagu galau dong", "label": {"intent": "play_music", "query": "galau"}}
+{"id": "train-jkt-029", "style": "jakarta_slang", "text": "besok pagi jam 7 ingetin gw bawa laptop", "label": {"intent": "set_reminder", "task": "bawa laptop", "time": "07:00", "date": "tomorrow"}}
+{"id": "train-msa-012", "style": "malay", "text": "Set penggera pukul 11 malam hari ini.", "label": {"intent": "set_alarm", "time": "23:00", "date": "today"}}
+{"id": "train-fid-082", "style": "formal_id", "text": "Putar lagu-lagu keroncong.", "label": {"intent": "play_music", "query": "keroncong"}}
+{"id": "train-cs-037", "style": "code_switch", "text": "remind me lusa buat bayar internet", "label": {"intent": "set_reminder", "task": "bayar internet", "date": "day_after_tomorrow"}}
+{"id": "train-cs-045", "style": "code_switch", "text": "WA ke Clara, tanya jadi join dinner gak", "label": {"intent": "send_message", "recipient": "Clara", "message": "jadi join dinner gak", "app": "whatsapp"}}
+{"id": "train-msa-055", "style": "malay", "text": "Buat panggilan video kepada nenek.", "label": {"intent": "make_call", "contact": "nenek", "call_type": "video"}}
+{"id": "train-fid-073", "style": "formal_id", "text": "Bagaimana prakiraan cuaca hari Rabu di Palembang?", "label": {"intent": "get_weather", "location": "Palembang", "date": "wednesday"}}
+{"id": "train-cs-091", "style": "code_switch", "text": "maps ke rumah Kevin dong, naik motor", "label": {"intent": "navigate", "destination": "rumah Kevin", "mode": "motorcycle"}}
+{"id": "train-fid-023", "style": "formal_id", "text": "Timer 40 menit untuk mencuci pakaian.", "label": {"intent": "set_timer", "duration_seconds": 2400, "label": "mencuci pakaian"}}
+{"id": "train-msa-018", "style": "malay", "text": "Set pemasa satu jam untuk tidur.", "label": {"intent": "set_timer", "duration_seconds": 3600, "label": "tidur"}}
+{"id": "train-fid-002", "style": "formal_id", "text": "Tolong setel alarm jam 6 pagi hari ini.", "label": {"intent": "set_alarm", "time": "06:00", "date": "today"}}
+{"id": "train-jkt-100", "style": "jakarta_slang", "text": "ke Gelora Bung Karno naik KRL gimana?", "label": {"intent": "navigate", "destination": "Gelora Bung Karno", "mode": "transit"}}
+{"id": "train-msa-038", "style": "malay", "text": "Ingatkan saya tukar minyak hitam kereta.", "label": {"intent": "set_reminder", "task": "tukar minyak hitam kereta"}}
+{"id": "train-cs-059", "style": "code_switch", "text": "call kantor please", "label": {"intent": "make_call", "contact": "kantor"}}
+{"id": "train-fid-038", "style": "formal_id", "text": "Tolong buatkan pengingat memperpanjang SIM hari ini.", "label": {"intent": "set_reminder", "task": "memperpanjang SIM", "date": "today"}}
+{"id": "train-fid-068", "style": "formal_id", "text": "Tampilkan prakiraan cuaca untuk hari Senin.", "label": {"intent": "get_weather", "date": "monday"}}
+{"id": "train-jkt-088", "style": "jakarta_slang", "text": "puterin lagu Juicy Luicy", "label": {"intent": "play_music", "query": "Juicy Luicy"}}
+{"id": "train-fid-100", "style": "formal_id", "text": "Pandu saya ke rumah Nenek dengan motor.", "label": {"intent": "navigate", "destination": "rumah Nenek", "mode": "motorcycle"}}
+{"id": "train-cs-026", "style": "code_switch", "text": "timer 45 seconds dong", "label": {"intent": "set_timer", "duration_seconds": 45}}
+{"id": "train-msa-090", "style": "malay", "text": "Tunjukkan jalan ke Pavilion Bukit Bintang.", "label": {"intent": "navigate", "destination": "Pavilion Bukit Bintang"}}
+{"id": "train-jkt-021", "style": "jakarta_slang", "text": "timer 45 menit buat nyuci", "label": {"intent": "set_timer", "duration_seconds": 2700, "label": "nyuci"}}
+{"id": "train-cs-064", "style": "code_switch", "text": "give Om Budi a call please", "label": {"intent": "make_call", "contact": "Om Budi"}}
+{"id": "train-msa-052", "style": "malay", "text": "Hantar mesej LINE kepada Mei Ling: terima kasih untuk hadiahnya.", "label": {"intent": "send_message", "recipient": "Mei Ling", "message": "terima kasih untuk hadiahnya", "app": "line"}}
+{"id": "train-msa-096", "style": "malay", "text": "Jalan ke Dataran Merdeka.", "label": {"intent": "navigate", "destination": "Dataran Merdeka"}}
+{"id": "train-cs-087", "style": "code_switch", "text": "play album Monokrom", "label": {"intent": "play_music", "query": "album Monokrom"}}
+{"id": "train-msa-003", "style": "malay", "text": "Pasang penggera pukul 8 malam untuk solat Isyak.", "label": {"intent": "set_alarm", "time": "20:00", "label": "solat Isyak"}}
+{"id": "train-jkt-044", "style": "jakarta_slang", "text": "bilangin ke Rehan lewat wa, besok gw gak masuk", "label": {"intent": "send_message", "recipient": "Rehan", "message": "besok gw gak masuk", "app": "whatsapp"}}
+{"id": "train-cs-011", "style": "code_switch", "text": "wake me up jam 3 am buat nonton F1", "label": {"intent": "set_alarm", "time": "03:00", "label": "nonton F1"}}
+{"id": "train-cs-078", "style": "code_switch", "text": "play lagu Tulus dong", "label": {"intent": "play_music", "query": "Tulus"}}
+{"id": "train-msa-036", "style": "malay", "text": "Ingatkan saya siram pokok hari ini pukul 6 petang.", "label": {"intent": "set_reminder", "task": "siram pokok", "time": "18:00", "date": "today"}}
+{"id": "train-jkt-091", "style": "jakarta_slang", "text": "ke Mall Kelapa Gading lewat mana ya?", "label": {"intent": "navigate", "destination": "Mall Kelapa Gading"}}
+{"id": "train-jkt-030", "style": "jakarta_slang", "text": "ingetin gw bayar BPJS hari Senin", "label": {"intent": "set_reminder", "task": "bayar BPJS", "date": "monday"}}
+{"id": "train-cs-067", "style": "code_switch", "text": "is it gonna be hot di Medan today?", "label": {"intent": "get_weather", "location": "Medan", "date": "today"}}
+{"id": "train-msa-068", "style": "malay", "text": "Panas tak di Kota Kinabalu hari ini?", "label": {"intent": "get_weather", "location": "Kota Kinabalu", "date": "today"}}
+{"id": "train-fid-092", "style": "formal_id", "text": "Bagaimana cara ke Taman Mini menggunakan transportasi umum?", "label": {"intent": "navigate", "destination": "Taman Mini", "mode": "transit"}}
+{"id": "train-jkt-004", "style": "jakarta_slang", "text": "bangunin gue jam 10 malem ya", "label": {"intent": "set_alarm", "time": "22:00"}}
+{"id": "train-cs-083", "style": "code_switch", "text": "play chill lo-fi beats", "label": {"intent": "play_music", "query": "chill lo-fi beats"}}
+{"id": "train-fid-091", "style": "formal_id", "text": "Arahkan saya ke Stasiun Gambir dengan sepeda motor.", "label": {"intent": "navigate", "destination": "Stasiun Gambir", "mode": "motorcycle"}}
+{"id": "train-msa-075", "style": "malay", "text": "Cuaca di Putrajaya hari Isnin macam mana?", "label": {"intent": "get_weather", "location": "Putrajaya", "date": "monday"}}
+{"id": "train-msa-028", "style": "malay", "text": "Ingatkan saya bayar bil elektrik esok.", "label": {"intent": "set_reminder", "task": "bayar bil elektrik", "date": "tomorrow"}}
+{"id": "train-msa-026", "style": "malay", "text": "Tetapkan pemasa 12 minit untuk bakar ayam.", "label": {"intent": "set_timer", "duration_seconds": 720, "label": "bakar ayam"}}
+{"id": "train-fid-070", "style": "formal_id", "text": "Bagaimana cuaca di Makassar lusa?", "label": {"intent": "get_weather", "location": "Makassar", "date": "day_after_tomorrow"}}
+{"id": "train-cs-013", "style": "code_switch", "text": "set alarm 5.45 am buat jogging", "label": {"intent": "set_alarm", "time": "05:45", "label": "jogging"}}
+{"id": "train-msa-084", "style": "malay", "text": "Pasang muzik dikir barat.", "label": {"intent": "play_music", "query": "dikir barat"}}
+{"id": "train-msa-030", "style": "malay", "text": "Buat peringatan untuk mesyuarat pukul 10 pagi hari Rabu.", "label": {"intent": "set_reminder", "task": "mesyuarat", "time": "10:00", "date": "wednesday"}}
+{"id": "train-cs-072", "style": "code_switch", "text": "temperature di Bandung sekarang berapa?", "label": {"intent": "get_weather", "location": "Bandung"}}
+{"id": "train-cs-025", "style": "code_switch", "text": "timer 4 jam buat marinasi daging", "label": {"intent": "set_timer", "duration_seconds": 14400, "label": "marinasi daging"}}
+{"id": "train-cs-005", "style": "code_switch", "text": "pasang alarm at 4 pm buat pick up anak", "label": {"intent": "set_alarm", "time": "16:00", "label": "pick up anak"}}
+{"id": "train-jkt-078", "style": "jakarta_slang", "text": "setel lagu dangdut", "label": {"intent": "play_music", "query": "dangdut"}}
+{"id": "train-fid-061", "style": "formal_id", "text": "Telepon adik saya sekarang.", "label": {"intent": "make_call", "contact": "adik"}}
+{"id": "train-cs-036", "style": "code_switch", "text": "tolong remind gw submit timesheet hari ini jam 5 sore", "label": {"intent": "set_reminder", "task": "submit timesheet", "time": "17:00", "date": "today"}}
+{"id": "train-jkt-061", "style": "jakarta_slang", "text": "telpon biasa aja ke Indra, jangan video", "label": {"intent": "make_call", "contact": "Indra", "call_type": "voice"}}
+{"id": "train-cs-027", "style": "code_switch", "text": "remind me to beli susu jam 6 sore", "label": {"intent": "set_reminder", "task": "beli susu", "time": "18:00"}}
+{"id": "train-cs-080", "style": "code_switch", "text": "play my workout playlist", "label": {"intent": "play_music", "query": "workout playlist"}}
+{"id": "train-jkt-087", "style": "jakarta_slang", "text": "pengen denger lagu Kopi Dangdut, puterin", "label": {"intent": "play_music", "query": "Kopi Dangdut"}}
+{"id": "train-cs-044", "style": "code_switch", "text": "send SMS ke Papa, bilang aku udah landing", "label": {"intent": "send_message", "recipient": "Papa", "message": "aku udah landing", "app": "sms"}}
+{"id": "train-msa-020", "style": "malay", "text": "Pemasa dua minit, tolong.", "label": {"intent": "set_timer", "duration_seconds": 120}}
+{"id": "train-msa-089", "style": "malay", "text": "Bawa saya ke Menara KL.", "label": {"intent": "navigate", "destination": "Menara KL"}}
+{"id": "train-msa-082", "style": "malay", "text": "Tolong pasang lagu-lagu Hujan.", "label": {"intent": "play_music", "query": "Hujan"}}
+{"id": "train-msa-050", "style": "malay", "text": "Tolong hantar mesej kepada cikgu Aminah bahawa anak saya demam hari ini.", "label": {"intent": "send_message", "recipient": "cikgu Aminah", "message": "anak saya demam hari ini"}}
+{"id": "train-jkt-020", "style": "jakarta_slang", "text": "itungin mundur 10 detik", "label": {"intent": "set_timer", "duration_seconds": 10}}
+{"id": "train-jkt-083", "style": "jakarta_slang", "text": "setel lagu Lathi", "label": {"intent": "play_music", "query": "Lathi"}}
+{"id": "train-jkt-032", "style": "jakarta_slang", "text": "ingetin gw beli pulsa", "label": {"intent": "set_reminder", "task": "beli pulsa"}}
+{"id": "train-fid-072", "style": "formal_id", "text": "Apakah akan cerah di Bali besok?", "label": {"intent": "get_weather", "location": "Bali", "date": "tomorrow"}}
+{"id": "train-msa-024", "style": "malay", "text": "Set pemasa 45 saat untuk senaman.", "label": {"intent": "set_timer", "duration_seconds": 45, "label": "senaman"}}
+{"id": "train-msa-031", "style": "malay", "text": "Ingatkan saya beli barang dapur.", "label": {"intent": "set_reminder", "task": "beli barang dapur"}}
+{"id": "train-jkt-035", "style": "jakarta_slang", "text": "jam 10 ntar ingetin gw meeting zoom", "label": {"intent": "set_reminder", "task": "meeting zoom", "time": "10:00"}}
+{"id": "train-fid-044", "style": "formal_id", "text": "Beri tahu Lina lewat pesan bahwa saya tidak bisa datang hari ini.", "label": {"intent": "send_message", "recipient": "Lina", "message": "saya tidak bisa datang hari ini"}}
+{"id": "train-cs-092", "style": "code_switch", "text": "take me to Bandara Halim", "label": {"intent": "navigate", "destination": "Bandara Halim"}}
+{"id": "train-jkt-042", "style": "jakarta_slang", "text": "kirim pesen ke bokap, pak aku udah nyampe", "label": {"intent": "send_message", "recipient": "bokap", "message": "pak aku udah nyampe"}}
+{"id": "train-fid-008", "style": "formal_id", "text": "Pasang alarm lusa pukul 08.15.", "label": {"intent": "set_alarm", "time": "08:15", "date": "day_after_tomorrow"}}
+{"id": "train-cs-012", "style": "code_switch", "text": "alarm Sunday jam 8 pagi dong", "label": {"intent": "set_alarm", "time": "08:00", "date": "sunday"}}
+{"id": "train-cs-097", "style": "code_switch", "text": "directions ke PIK 2 naik mobil", "label": {"intent": "navigate", "destination": "PIK 2", "mode": "driving"}}
+{"id": "train-fid-065", "style": "formal_id", "text": "Bagaimana cuaca hari ini?", "label": {"intent": "get_weather", "date": "today"}}
+{"id": "train-msa-021", "style": "malay", "text": "Set pemasa 40 minit untuk basuh baju.", "label": {"intent": "set_timer", "duration_seconds": 2400, "label": "basuh baju"}}
+{"id": "train-fid-016", "style": "formal_id", "text": "Tolong hitung mundur satu menit.", "label": {"intent": "set_timer", "duration_seconds": 60}}
+{"id": "train-jkt-051", "style": "jakarta_slang", "text": "chat Dito bilangin gue telat 10 menit", "label": {"intent": "send_message", "recipient": "Dito", "message": "gue telat 10 menit"}}
+{"id": "train-cs-082", "style": "code_switch", "text": "play Rumah ke Rumah by Hindia", "label": {"intent": "play_music", "query": "Rumah ke Rumah Hindia"}}
+{"id": "train-jkt-010", "style": "jakarta_slang", "text": "alarm lusa jam 9 ya", "label": {"intent": "set_alarm", "time": "09:00", "date": "day_after_tomorrow"}}
+{"id": "train-msa-073", "style": "malay", "text": "Adakah cerah di Langkawi hari Ahad?", "label": {"intent": "get_weather", "location": "Langkawi", "date": "sunday"}}
+{"id": "train-fid-037", "style": "formal_id", "text": "Ingatkan saya menghadiri arisan hari Minggu pukul 2 siang.", "label": {"intent": "set_reminder", "task": "menghadiri arisan", "time": "14:00", "date": "sunday"}}
+{"id": "train-fid-067", "style": "formal_id", "text": "Apakah hari ini akan hujan di Bogor?", "label": {"intent": "get_weather", "location": "Bogor", "date": "today"}}
+{"id": "train-cs-096", "style": "code_switch", "text": "navigate ke kampus, I'm walking", "label": {"intent": "navigate", "destination": "kampus", "mode": "walking"}}
+{"id": "train-cs-076", "style": "code_switch", "text": "weather di Lombok hari Kamis gimana?", "label": {"intent": "get_weather", "location": "Lombok", "date": "thursday"}}
+{"id": "train-cs-029", "style": "code_switch", "text": "remind me meeting sama boss jam 9 pagi besok", "label": {"intent": "set_reminder", "task": "meeting sama boss", "time": "09:00", "date": "tomorrow"}}
+{"id": "train-jkt-016", "style": "jakarta_slang", "text": "setel timer 20 menit buat rebus telor", "label": {"intent": "set_timer", "duration_seconds": 1200, "label": "rebus telor"}}
+{"id": "train-fid-076", "style": "formal_id", "text": "Cuaca di Pontianak hari ini bagaimana?", "label": {"intent": "get_weather", "location": "Pontianak", "date": "today"}}
+{"id": "train-cs-042", "style": "code_switch", "text": "message my boss, bilang I'm sick today", "label": {"intent": "send_message", "recipient": "boss", "message": "I'm sick today"}}
+{"id": "train-jkt-019", "style": "jakarta_slang", "text": "timer sejam ya", "label": {"intent": "set_timer", "duration_seconds": 3600}}
+{"id": "train-cs-034", "style": "code_switch", "text": "reminder dong: dinner sama Sarah hari Jumat jam 7 malem", "label": {"intent": "set_reminder", "task": "dinner sama Sarah", "time": "19:00", "date": "friday"}}
+{"id": "train-fid-096", "style": "formal_id", "text": "Arahkan ke kantor saya.", "label": {"intent": "navigate", "destination": "kantor"}}
+{"id": "train-cs-098", "style": "code_switch", "text": "maps to Ragunan Zoo", "label": {"intent": "navigate", "destination": "Ragunan Zoo"}}
+{"id": "train-cs-051", "style": "code_switch", "text": "message Tante Lia: makasih for the cake ya", "label": {"intent": "send_message", "recipient": "Tante Lia", "message": "makasih for the cake ya"}}
+{"id": "train-jkt-049", "style": "jakarta_slang", "text": "kirim pesen ke Om Heri, makasih om udah dibantuin", "label": {"intent": "send_message", "recipient": "Om Heri", "message": "makasih om udah dibantuin"}}
+{"id": "train-jkt-033", "style": "jakarta_slang", "text": "ingetin gue ngambil laundryan lusa", "label": {"intent": "set_reminder", "task": "ngambil laundryan", "date": "day_after_tomorrow"}}

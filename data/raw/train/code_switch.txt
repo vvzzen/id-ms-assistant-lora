@@ -1,0 +1,102 @@
+# TRAIN — Indonesian-English code-switching.
+# Format: <command> => <intent> | slot=value | slot=value
+set alarm jam 5 pagi please => set_alarm | time=05:00
+wake me up at 6.30 besok => set_alarm | time=06:30 | date=tomorrow
+alarm for 7 am hari Senin dong => set_alarm | time=07:00 | date=monday
+set alarm jam 9 malem buat call client => set_alarm | time=21:00 | label=call client
+pasang alarm at 4 pm buat pick up anak => set_alarm | time=16:00 | label=pick up anak
+wake me up jam setengah 8 tomorrow => set_alarm | time=07:30 | date=tomorrow
+alarm jam 10 pagi on Friday ya => set_alarm | time=10:00 | date=friday
+set an alarm jam 12 siang for lunch => set_alarm | time=12:00 | label=lunch
+alarm lusa jam 6 am => set_alarm | time=06:00 | date=day_after_tomorrow
+tolong set alarm for 11 pm tonight => set_alarm | time=23:00 | date=today
+wake me up jam 3 am buat nonton F1 => set_alarm | time=03:00 | label=nonton F1
+alarm Sunday jam 8 pagi dong => set_alarm | time=08:00 | date=sunday
+set alarm 5.45 am buat jogging => set_alarm | time=05:45 | label=jogging
+set timer 15 minutes dong => set_timer | duration_seconds=900
+timer 3 menit for my tea => set_timer | duration_seconds=180 | label=tea
+start timer setengah jam => set_timer | duration_seconds=1800
+countdown 60 seconds please => set_timer | duration_seconds=60
+timer 2 jam buat charging laptop => set_timer | duration_seconds=7200 | label=charging laptop
+set a timer for 10 menit, lagi bikin pasta => set_timer | duration_seconds=600 | label=bikin pasta
+timer 90 detik buat microwave nasi => set_timer | duration_seconds=90 | label=microwave nasi
+set timer one hour please => set_timer | duration_seconds=3600
+timer 20 menit for meditation => set_timer | duration_seconds=1200 | label=meditation
+start countdown 5 menit => set_timer | duration_seconds=300
+set timer 35 menit buat workout => set_timer | duration_seconds=2100 | label=workout
+timer 4 jam buat marinasi daging => set_timer | duration_seconds=14400 | label=marinasi daging
+timer 45 seconds dong => set_timer | duration_seconds=45
+remind me to beli susu jam 6 sore => set_reminder | task=beli susu | time=18:00
+reminder buat bayar credit card tomorrow => set_reminder | task=bayar credit card | date=tomorrow
+remind me meeting sama boss jam 9 pagi besok => set_reminder | task=meeting sama boss | time=09:00 | date=tomorrow
+set reminder: pick up laundry hari Kamis => set_reminder | task=pick up laundry | date=thursday
+remind me to call Mom tonight jam 8 => set_reminder | task=call Mom | time=20:00 | date=today
+ingetin gw to renew passport hari Senin => set_reminder | task=renew passport | date=monday
+remind me buat take medicine jam 10 malem => set_reminder | task=take medicine | time=22:00
+reminder dong: dinner sama Sarah hari Jumat jam 7 malem => set_reminder | task=dinner sama Sarah | time=19:00 | date=friday
+remind me to water the plants => set_reminder | task=water the plants
+tolong remind gw submit timesheet hari ini jam 5 sore => set_reminder | task=submit timesheet | time=17:00 | date=today
+remind me lusa buat bayar internet => set_reminder | task=bayar internet | date=day_after_tomorrow
+set a reminder to cek oli motor on Saturday => set_reminder | task=cek oli motor | date=saturday
+remind me jam 1 siang buat lunch meeting => set_reminder | task=lunch meeting | time=13:00
+send a WA ke Jessica: I'm on my way => send_message | recipient=Jessica | message=I'm on my way | app=whatsapp
+text Bobby, bilang meetingnya di-cancel => send_message | recipient=Bobby | message=meetingnya di-cancel
+message my boss, bilang I'm sick today => send_message | recipient=boss | message=I'm sick today
+kirim text ke Andre: thanks for today bro => send_message | recipient=Andre | message=thanks for today bro
+send SMS ke Papa, bilang aku udah landing => send_message | recipient=Papa | message=aku udah landing | app=sms
+WA ke Clara, tanya jadi join dinner gak => send_message | recipient=Clara | message=jadi join dinner gak | app=whatsapp
+send message to the team group: deadline-nya besok ya guys => send_message | recipient=team group | message=deadline-nya besok ya guys
+telegram ke Yosua: file-nya udah aku upload => send_message | recipient=Yosua | message=file-nya udah aku upload | app=telegram
+text my bestie, bilang happy birthday => send_message | recipient=bestie | message=happy birthday
+send a LINE message ke Michelle: see you at the cafe => send_message | recipient=Michelle | message=see you at the cafe | app=line
+WA ke driver Gojek, bilang I'm at the lobby => send_message | recipient=driver Gojek | message=I'm at the lobby | app=whatsapp
+message Tante Lia: makasih for the cake ya => send_message | recipient=Tante Lia | message=makasih for the cake ya
+send message ke Steven bilang aku udah transfer => send_message | recipient=Steven | message=aku udah transfer
+call Papa dong => make_call | contact=Papa
+video call Mama please => make_call | contact=Mama | call_type=video
+call my brother sekarang => make_call | contact=brother
+tolong call Ko Hendra => make_call | contact=Ko Hendra
+facetime Jessica dong => make_call | contact=Jessica | call_type=video
+voice call ke Rangga => make_call | contact=Rangga | call_type=voice
+call kantor please => make_call | contact=kantor
+vidcall my parents => make_call | contact=parents | call_type=video
+call Dr. Sarah => make_call | contact=Dr. Sarah
+ring Kak Intan dong => make_call | contact=Kak Intan
+video call sama tim marketing => make_call | contact=tim marketing | call_type=video
+give Om Budi a call please => make_call | contact=Om Budi
+what's the weather hari ini? => get_weather | date=today
+weather Surabaya besok gimana? => get_weather | location=Surabaya | date=tomorrow
+is it gonna be hot di Medan today? => get_weather | location=Medan | date=today
+cek forecast buat Saturday => get_weather | date=saturday
+bakal hujan gak tomorrow di Bogor? => get_weather | location=Bogor | date=tomorrow
+weather update dong => get_weather
+how's the weather di Singapore lusa? => get_weather | location=Singapore | date=day_after_tomorrow
+temperature di Bandung sekarang berapa? => get_weather | location=Bandung
+perlu bawa umbrella gak hari ini? => get_weather | date=today
+weather forecast Yogya for Monday => get_weather | location=Yogya | date=monday
+rain gak di Tangsel tonight? => get_weather | location=Tangsel | date=today
+weather di Lombok hari Kamis gimana? => get_weather | location=Lombok | date=thursday
+play some jazz dong => play_music | query=jazz
+play lagu Tulus dong => play_music | query=Tulus
+play Hindia yang Secukupnya => play_music | query=Hindia Secukupnya
+play my workout playlist => play_music | query=workout playlist
+play lagu-lagu Coldplay please => play_music | query=Coldplay
+play Rumah ke Rumah by Hindia => play_music | query=Rumah ke Rumah Hindia
+play chill lo-fi beats => play_music | query=chill lo-fi beats
+play Mahalini dong => play_music | query=Mahalini
+play lagu Sial by Mahalini => play_music | query=Sial Mahalini
+play K-pop playlist buat nyetir => play_music | query=K-pop playlist
+play album Monokrom => play_music | query=album Monokrom
+play some indie Indonesia => play_music | query=indie Indonesia
+navigate ke Pacific Place => navigate | destination=Pacific Place
+directions to Stasiun Tebet, jalan kaki aja => navigate | destination=Stasiun Tebet | mode=walking
+maps ke rumah Kevin dong, naik motor => navigate | destination=rumah Kevin | mode=motorcycle
+take me to Bandara Halim => navigate | destination=Bandara Halim
+navigate to the nearest pom bensin => navigate | destination=nearest pom bensin
+route ke Senayan City pake MRT => navigate | destination=Senayan City | mode=transit
+go to Kemang by car please => navigate | destination=Kemang | mode=driving
+navigate ke kampus, I'm walking => navigate | destination=kampus | mode=walking
+directions ke PIK 2 naik mobil => navigate | destination=PIK 2 | mode=driving
+maps to Ragunan Zoo => navigate | destination=Ragunan Zoo
+take me home dong => navigate | destination=home
+navigate ke Stasiun Jatinegara pake KRL => navigate | destination=Stasiun Jatinegara | mode=transit

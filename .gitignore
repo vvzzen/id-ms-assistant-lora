@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/
+smoke/
+results.zip
+.DS_Store

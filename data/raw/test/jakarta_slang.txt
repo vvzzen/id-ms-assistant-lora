@@ -1,0 +1,27 @@
+# TEST SET — Jakarta slang. Frozen before training; never train on these.
+# Format: <command> => <intent> | slot=value | slot=value
+bangunin gw jam 6 besok ya => set_alarm | time=06:00 | date=tomorrow
+alarm jam setengah 5 pagi dong, mau sahur => set_alarm | time=04:30 | label=sahur
+pasangin alarm jam 8 malem buat nonton bola => set_alarm | time=20:00 | label=nonton bola
+timer 10 menit dong, gw lagi masak indomie => set_timer | duration_seconds=600 | label=masak indomie
+itungin 30 detik ya => set_timer | duration_seconds=30
+bentar, setel timer sejam setengah => set_timer | duration_seconds=5400
+ingetin gue beli galon ntar jam 4 sore => set_reminder | task=beli galon | time=16:00
+ntar malem jam 9 ingetin gw transfer duit ke Andi => set_reminder | task=transfer duit ke Andi | time=21:00
+besok ingetin gw bayar kosan ya => set_reminder | task=bayar kosan | date=tomorrow
+chat si Rina bilangin gw udah otw => send_message | recipient=Rina | message=gw udah otw
+wa nyokap gw dong, bilang gw pulang telat => send_message | recipient=nyokap | message=gw pulang telat | app=whatsapp
+kirimin pesen ke Bang Jali, bang besok jadi futsal kagak? => send_message | recipient=Bang Jali | message=bang besok jadi futsal kagak?
+telponin bokap gw dong => make_call | contact=bokap
+vidcall si Tasya bentar => make_call | contact=Tasya | call_type=video
+tolong telpon Mas Dimas sekarang => make_call | contact=Mas Dimas
+ujan gak ya ntar sore? => get_weather
+cuaca di Depok besok gimana sih? => get_weather | location=Depok | date=tomorrow
+panas gak di Bekasi hari ini? => get_weather | location=Bekasi | date=today
+puterin lagu Tulus yang Hati-Hati di Jalan dong => play_music | query=Tulus Hati-Hati di Jalan
+setelin lagu-lagu Sheila on 7 dong => play_music | query=Sheila on 7
+mau dengerin dangdut koplo nih, puterin => play_music | query=dangdut koplo
+anterin gw ke Blok M naik motor => navigate | destination=Blok M | mode=motorcycle
+ke Stasiun Sudirman lewat mana ya? gw jalan kaki => navigate | destination=Stasiun Sudirman | mode=walking
+arahin ke rumah Bang Udin dong => navigate | destination=rumah Bang Udin
+bangunin gue lusa jam 7 pagi => set_alarm | time=07:00 | date=day_after_tomorrow

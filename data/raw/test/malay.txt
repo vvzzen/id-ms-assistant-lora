@@ -1,0 +1,27 @@
+# TEST SET — Malay (Malaysia). Frozen before training; never train on these.
+# Format: <command> => <intent> | slot=value | slot=value
+Kejutkan saya pukul 6 pagi esok. => set_alarm | time=06:00 | date=tomorrow
+Set penggera pukul 5.45 pagi hari Isnin. => set_alarm | time=05:45 | date=monday
+Tolong pasang jam loceng pukul 10 malam untuk tidur. => set_alarm | time=22:00 | label=tidur
+Tetapkan pemasa selama 20 minit. => set_timer | duration_seconds=1200
+Set pemasa 3 minit untuk rebus telur. => set_timer | duration_seconds=180 | label=rebus telur
+Pasang pemasa satu jam setengah. => set_timer | duration_seconds=5400
+Ingatkan saya untuk ambil ubat pukul 8 malam. => set_reminder | task=ambil ubat | time=20:00
+Peringatkan saya hantar laporan kepada bos esok. => set_reminder | task=hantar laporan kepada bos | date=tomorrow
+Tolong ingatkan saya bayar bil air hari Jumaat pukul 3 petang. => set_reminder | task=bayar bil air | time=15:00 | date=friday
+Hantar mesej kepada Aisyah, katakan saya dah sampai. => send_message | recipient=Aisyah | message=saya dah sampai
+Hantar WhatsApp kepada abang saya: jumpa di kedai mamak pukul 9. => send_message | recipient=abang | message=jumpa di kedai mamak pukul 9 | app=whatsapp
+Tolong hantar Telegram kepada Encik Faizal bahawa mesyuarat dibatalkan. => send_message | recipient=Encik Faizal | message=mesyuarat dibatalkan | app=telegram
+Telefon mak saya. => make_call | contact=mak
+Buat panggilan video kepada Hafiz. => make_call | contact=Hafiz | call_type=video
+Tolong hubungi Puan Rohana. => make_call | contact=Puan Rohana
+Bagaimana cuaca di Johor Bahru hari ini? => get_weather | location=Johor Bahru | date=today
+Adakah hujan di Kuala Lumpur esok? => get_weather | location=Kuala Lumpur | date=tomorrow
+Cuaca lusa macam mana? => get_weather | date=day_after_tomorrow
+Mainkan lagu Siti Nurhaliza. => play_music | query=Siti Nurhaliza
+Pasang lagu Cindai. => play_music | query=Cindai
+Mainkan lagu-lagu P. Ramlee. => play_music | query=P. Ramlee
+Bawa saya ke KLCC. => navigate | destination=KLCC
+Tunjukkan jalan ke Masjid Negara dengan berjalan kaki. => navigate | destination=Masjid Negara | mode=walking
+Navigasi ke Lapangan Terbang Antarabangsa Kuala Lumpur, saya memandu. => navigate | destination=Lapangan Terbang Antarabangsa Kuala Lumpur | mode=driving
+Ingatkan saya beli roti canai pukul 7 suku pagi esok. => set_reminder | task=beli roti canai | time=07:15 | date=tomorrow

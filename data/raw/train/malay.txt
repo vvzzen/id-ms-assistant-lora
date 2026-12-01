@@ -1,0 +1,102 @@
+# TRAIN — Malay (Malaysia).
+# Format: <command> => <intent> | slot=value | slot=value
+Kejutkan saya pukul 5 pagi. => set_alarm | time=05:00
+Set penggera pukul 6.30 pagi esok. => set_alarm | time=06:30 | date=tomorrow
+Pasang penggera pukul 8 malam untuk solat Isyak. => set_alarm | time=20:00 | label=solat Isyak
+Tolong kejutkan saya pukul tujuh setengah pagi. => set_alarm | time=07:30
+Penggera pukul 2 petang hari Selasa. => set_alarm | time=14:00 | date=tuesday
+Kejutkan saya lusa pukul 6 pagi. => set_alarm | time=06:00 | date=day_after_tomorrow
+Set jam loceng pukul 4.30 pagi untuk sahur. => set_alarm | time=04:30 | label=sahur
+Tetapkan penggera pukul 9 pagi hari Ahad. => set_alarm | time=09:00 | date=sunday
+Bangunkan saya pukul 12 tengah hari. => set_alarm | time=12:00
+Pasang penggera pukul 5 petang untuk ambil anak. => set_alarm | time=17:00 | label=ambil anak
+Kejutkan saya pukul 6 suku pagi hari Khamis. => set_alarm | time=06:15 | date=thursday
+Set penggera pukul 11 malam hari ini. => set_alarm | time=23:00 | date=today
+Tolong set penggera pukul 7 pagi hari Sabtu. => set_alarm | time=07:00 | date=saturday
+Set pemasa 10 minit. => set_timer | duration_seconds=600
+Tetapkan pemasa lima minit untuk goreng telur. => set_timer | duration_seconds=300 | label=goreng telur
+Pasang pemasa setengah jam. => set_timer | duration_seconds=1800
+Kira undur 30 saat. => set_timer | duration_seconds=30
+Set pemasa satu jam untuk tidur. => set_timer | duration_seconds=3600 | label=tidur
+Tetapkan pemasa 15 minit untuk rehat. => set_timer | duration_seconds=900 | label=rehat
+Pemasa dua minit, tolong. => set_timer | duration_seconds=120
+Set pemasa 40 minit untuk basuh baju. => set_timer | duration_seconds=2400 | label=basuh baju
+Mulakan pemasa 25 minit. => set_timer | duration_seconds=1500
+Tolong pasang pemasa 2 jam. => set_timer | duration_seconds=7200
+Set pemasa 45 saat untuk senaman. => set_timer | duration_seconds=45 | label=senaman
+Kira undur seminit. => set_timer | duration_seconds=60
+Tetapkan pemasa 12 minit untuk bakar ayam. => set_timer | duration_seconds=720 | label=bakar ayam
+Ingatkan saya untuk telefon ayah pukul 9 malam. => set_reminder | task=telefon ayah | time=21:00
+Ingatkan saya bayar bil elektrik esok. => set_reminder | task=bayar bil elektrik | date=tomorrow
+Tolong ingatkan saya ambil baju di dobi pukul 5 petang. => set_reminder | task=ambil baju di dobi | time=17:00
+Buat peringatan untuk mesyuarat pukul 10 pagi hari Rabu. => set_reminder | task=mesyuarat | time=10:00 | date=wednesday
+Ingatkan saya beli barang dapur. => set_reminder | task=beli barang dapur
+Peringatkan saya hantar kereta ke bengkel hari Isnin. => set_reminder | task=hantar kereta ke bengkel | date=monday
+Ingatkan saya minum air pukul 3 petang. => set_reminder | task=minum air | time=15:00
+Tolong ingatkan saya pulangkan buku perpustakaan lusa. => set_reminder | task=pulangkan buku perpustakaan | date=day_after_tomorrow
+Ingatkan saya pergi kenduri kahwin sepupu hari Sabtu. => set_reminder | task=pergi kenduri kahwin sepupu | date=saturday
+Ingatkan saya siram pokok hari ini pukul 6 petang. => set_reminder | task=siram pokok | time=18:00 | date=today
+Ingatkan saya ambil ubat darah tinggi pukul 8 pagi esok. => set_reminder | task=ambil ubat darah tinggi | time=08:00 | date=tomorrow
+Ingatkan saya tukar minyak hitam kereta. => set_reminder | task=tukar minyak hitam kereta
+Tolong ingatkan saya telefon pejabat cukai hari Khamis pukul 11 pagi. => set_reminder | task=telefon pejabat cukai | time=11:00 | date=thursday
+Hantar mesej kepada Amir, katakan saya lambat sikit. => send_message | recipient=Amir | message=saya lambat sikit
+Hantar WhatsApp kepada isteri saya: saya balik lewat malam ini. => send_message | recipient=isteri | message=saya balik lewat malam ini | app=whatsapp
+Tolong mesej Kak Long, beritahu kenduri mula pukul 12. => send_message | recipient=Kak Long | message=kenduri mula pukul 12
+Hantar SMS kepada Ah Seng: barang dah sampai. => send_message | recipient=Ah Seng | message=barang dah sampai | app=sms
+Hantar Telegram kepada kumpulan projek bahawa slaid sudah siap. => send_message | recipient=kumpulan projek | message=slaid sudah siap | app=telegram
+Beritahu Farah melalui mesej yang saya tunggu di stesen LRT. => send_message | recipient=Farah | message=saya tunggu di stesen LRT
+WhatsApp mak saya: mak, saya dah makan. => send_message | recipient=mak | message=mak, saya dah makan | app=whatsapp
+Hantar mesej kepada Encik Lim bahawa invois sudah dibayar. => send_message | recipient=Encik Lim | message=invois sudah dibayar
+Mesej adik saya, suruh dia kunci pintu. => send_message | recipient=adik | message=kunci pintu
+Hantar WhatsApp kepada Zul: jom main badminton petang ni. => send_message | recipient=Zul | message=jom main badminton petang ni | app=whatsapp
+Tolong hantar mesej kepada cikgu Aminah bahawa anak saya demam hari ini. => send_message | recipient=cikgu Aminah | message=anak saya demam hari ini
+Hantar SMS kepada Pak Cik Rahman: selamat hari raya. => send_message | recipient=Pak Cik Rahman | message=selamat hari raya | app=sms
+Hantar mesej LINE kepada Mei Ling: terima kasih untuk hadiahnya. => send_message | recipient=Mei Ling | message=terima kasih untuk hadiahnya | app=line
+Telefon ayah saya. => make_call | contact=ayah
+Hubungi Encik Razak. => make_call | contact=Encik Razak
+Buat panggilan video kepada nenek. => make_call | contact=nenek | call_type=video
+Tolong telefon pejabat. => make_call | contact=pejabat
+Panggil Siti melalui panggilan suara. => make_call | contact=Siti | call_type=voice
+Telefon Kak Ngah sekarang. => make_call | contact=Kak Ngah
+Buat panggilan video dengan keluarga di kampung. => make_call | contact=keluarga di kampung | call_type=video
+Hubungi doktor Kamal. => make_call | contact=doktor Kamal
+Tolong telefon kawan saya Danial. => make_call | contact=Danial
+Mulakan panggilan video dengan isteri saya. => make_call | contact=isteri | call_type=video
+Telefon abang Fadzil. => make_call | contact=abang Fadzil
+Hubungi Puan Siew Lan melalui telefon. => make_call | contact=Puan Siew Lan
+Cuaca hari ini macam mana? => get_weather | date=today
+Adakah hujan di Shah Alam petang ini? => get_weather | location=Shah Alam | date=today
+Ramalan cuaca Pulau Pinang esok. => get_weather | location=Pulau Pinang | date=tomorrow
+Panas tak di Kota Kinabalu hari ini? => get_weather | location=Kota Kinabalu | date=today
+Cuaca di Melaka hari Sabtu? => get_weather | location=Melaka | date=saturday
+Semak cuaca sekarang. => get_weather
+Perlu bawa payung tak esok? => get_weather | date=tomorrow
+Bagaimana cuaca di Ipoh lusa? => get_weather | location=Ipoh | date=day_after_tomorrow
+Adakah cerah di Langkawi hari Ahad? => get_weather | location=Langkawi | date=sunday
+Suhu di Kuching sekarang berapa? => get_weather | location=Kuching
+Cuaca di Putrajaya hari Isnin macam mana? => get_weather | location=Putrajaya | date=monday
+Hujan tak malam ni di Cyberjaya? => get_weather | location=Cyberjaya | date=today
+Mainkan lagu Sudirman. => play_music | query=Sudirman
+Pasang lagu Gemilang. => play_music | query=Gemilang
+Mainkan muzik nasyid. => play_music | query=nasyid
+Main lagu Ella. => play_music | query=Ella
+Mainkan lagu Isabella dari Search. => play_music | query=Isabella Search
+Tolong pasang lagu-lagu Hujan. => play_music | query=Hujan
+Mainkan lagu Balik Kampung. => play_music | query=Balik Kampung
+Pasang muzik dikir barat. => play_music | query=dikir barat
+Mainkan lagu Faizal Tahir. => play_music | query=Faizal Tahir
+Saya nak dengar lagu Sampai Syurga, tolong mainkan. => play_music | query=Sampai Syurga
+Mainkan lagu-lagu Yuna. => play_music | query=Yuna
+Pasang lagu Jerat Percintaan oleh Siti Nurhaliza. => play_music | query=Jerat Percintaan Siti Nurhaliza
+Bawa saya ke Menara KL. => navigate | destination=Menara KL
+Tunjukkan jalan ke Pavilion Bukit Bintang. => navigate | destination=Pavilion Bukit Bintang
+Navigasi ke Hospital Kuala Lumpur dengan kereta. => navigate | destination=Hospital Kuala Lumpur | mode=driving
+Macam mana nak ke Batu Caves naik KTM? => navigate | destination=Batu Caves | mode=transit
+Tunjukkan arah ke stesen MRT terdekat dengan berjalan kaki. => navigate | destination=stesen MRT terdekat | mode=walking
+Bawa saya balik ke rumah. => navigate | destination=rumah
+Navigasi ke Mid Valley naik motosikal. => navigate | destination=Mid Valley | mode=motorcycle
+Jalan ke Dataran Merdeka. => navigate | destination=Dataran Merdeka
+Tunjukkan laluan ke Universiti Malaya dengan pengangkutan awam. => navigate | destination=Universiti Malaya | mode=transit
+Bawa saya ke pejabat. => navigate | destination=pejabat
+Arah ke Sunway Pyramid, saya naik motor. => navigate | destination=Sunway Pyramid | mode=motorcycle
+Saya nak pergi Pasar Seni, tunjukkan jalan kaki. => navigate | destination=Pasar Seni | mode=walking

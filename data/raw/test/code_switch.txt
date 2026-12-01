@@ -1,0 +1,27 @@
+# TEST SET — Indonesian-English code-switching. Frozen before training; never train on these.
+# Format: <command> => <intent> | slot=value | slot=value
+set alarm jam 6 besok dong => set_alarm | time=06:00 | date=tomorrow
+tolong set alarm for 5.30 am dong => set_alarm | time=05:30
+wake me up jam 7 hari Sabtu ya => set_alarm | time=07:00 | date=saturday
+set timer 25 menit buat pomodoro => set_timer | duration_seconds=1500 | label=pomodoro
+timer 1 jam please, lagi laundry => set_timer | duration_seconds=3600 | label=laundry
+start a timer for 8 menit => set_timer | duration_seconds=480
+remind me buat submit assignment jam 11 malem => set_reminder | task=submit assignment | time=23:00
+reminder dong, meeting sama client hari Rabu jam 2 siang => set_reminder | task=meeting sama client | time=14:00 | date=wednesday
+jangan lupa ingetin gw call dentist tomorrow => set_reminder | task=call dentist | date=tomorrow
+send message ke Kevin, bilang I'm running late => send_message | recipient=Kevin | message=I'm running late
+WA ke group kantor: guys meeting dipindah ke jam 3 => send_message | recipient=group kantor | message=guys meeting dipindah ke jam 3 | app=whatsapp
+text my sister, tanya udah makan belum => send_message | recipient=sister | message=udah makan belum
+call mama sekarang dong => make_call | contact=mama
+video call sama Nadia please => make_call | contact=Nadia | call_type=video
+tolong call Pak RT => make_call | contact=Pak RT
+weather di Bali tomorrow gimana? => get_weather | location=Bali | date=tomorrow
+is it gonna rain hari ini di Jakarta? => get_weather | location=Jakarta | date=today
+cek weather Bandung hari Minggu => get_weather | location=Bandung | date=sunday
+play lagu Celengan Rindu dong => play_music | query=Celengan Rindu
+play some lo-fi buat kerja => play_music | query=lo-fi
+play Nadin Amizah yang Bertaut => play_music | query=Nadin Amizah Bertaut
+navigate ke Grand Indonesia naik mobil => navigate | destination=Grand Indonesia | mode=driving
+directions ke Kota Tua pake public transport => navigate | destination=Kota Tua | mode=transit
+maps ke kantor dong, I'm driving => navigate | destination=kantor | mode=driving
+remind me to angkat jemuran in the afternoon => set_reminder | task=angkat jemuran

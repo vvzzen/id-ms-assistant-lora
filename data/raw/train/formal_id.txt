@@ -1,0 +1,102 @@
+# TRAIN — formal Indonesian.
+# Format: <command> => <intent> | slot=value | slot=value
+Pasang alarm pukul 04.00 untuk sahur. => set_alarm | time=04:00 | label=sahur
+Tolong setel alarm jam 6 pagi hari ini. => set_alarm | time=06:00 | date=today
+Bangunkan saya pukul tujuh besok. => set_alarm | time=07:00 | date=tomorrow
+Atur alarm pukul 14.30 untuk rapat mingguan. => set_alarm | time=14:30 | label=rapat mingguan
+Saya ingin alarm berbunyi pukul 9 malam. => set_alarm | time=21:00
+Setel alarm pukul setengah tujuh pagi pada hari Rabu. => set_alarm | time=06:30 | date=wednesday
+Tolong bangunkan saya jam 5 sore nanti. => set_alarm | time=17:00
+Pasang alarm lusa pukul 08.15. => set_alarm | time=08:15 | date=day_after_tomorrow
+Buat alarm pukul 11 siang dengan nama jemput adik. => set_alarm | time=11:00 | label=jemput adik
+Mohon aktifkan alarm pukul 03.45 hari Jumat. => set_alarm | time=03:45 | date=friday
+Bangunkan saya pukul 12 malam untuk menonton pertandingan. => set_alarm | time=00:00 | label=menonton pertandingan
+Setel alarm pukul delapan pagi hari Minggu. => set_alarm | time=08:00 | date=sunday
+Alarm pukul 16.45 untuk berangkat ke stasiun. => set_alarm | time=16:45 | label=berangkat ke stasiun
+Setel timer lima menit. => set_timer | duration_seconds=300
+Pasang pengatur waktu 30 menit untuk tidur siang. => set_timer | duration_seconds=1800 | label=tidur siang
+Tolong hitung mundur satu menit. => set_timer | duration_seconds=60
+Atur timer selama 1 jam 15 menit. => set_timer | duration_seconds=4500
+Mulai timer 20 detik. => set_timer | duration_seconds=20
+Pasang timer tiga jam untuk ungkep ayam. => set_timer | duration_seconds=10800 | label=ungkep ayam
+Setel pengatur waktu 7 menit untuk merebus mi. => set_timer | duration_seconds=420 | label=merebus mi
+Tolong atur timer setengah jam. => set_timer | duration_seconds=1800
+Hitung mundur 90 detik untuk latihan plank. => set_timer | duration_seconds=90 | label=latihan plank
+Timer 40 menit untuk mencuci pakaian. => set_timer | duration_seconds=2400 | label=mencuci pakaian
+Mohon setel pengatur waktu dua menit. => set_timer | duration_seconds=120
+Pasang timer 4 menit untuk memasak telur setengah matang. => set_timer | duration_seconds=240 | label=memasak telur setengah matang
+Atur timer 50 menit untuk belajar. => set_timer | duration_seconds=3000 | label=belajar
+Ingatkan saya untuk menelepon Ibu pukul 7 malam. => set_reminder | task=menelepon Ibu | time=19:00
+Buat pengingat membeli obat besok pagi pukul 8. => set_reminder | task=membeli obat | time=08:00 | date=tomorrow
+Tolong ingatkan saya menyiram tanaman hari Selasa. => set_reminder | task=menyiram tanaman | date=tuesday
+Ingatkan saya rapat tim pukul 10.30. => set_reminder | task=rapat tim | time=10:30
+Saya perlu diingatkan untuk mengirim laporan keuangan hari Jumat pukul 4 sore. => set_reminder | task=mengirim laporan keuangan | time=16:00 | date=friday
+Ingatkan saya membayar cicilan motor lusa. => set_reminder | task=membayar cicilan motor | date=day_after_tomorrow
+Buat pengingat untuk mengambil paket di kantor pos. => set_reminder | task=mengambil paket di kantor pos
+Tolong ingatkan saya minum vitamin pukul 6 pagi besok. => set_reminder | task=minum vitamin | time=06:00 | date=tomorrow
+Ingatkan saya untuk mengembalikan buku perpustakaan hari Senin. => set_reminder | task=mengembalikan buku perpustakaan | date=monday
+Pasang pengingat pukul 20.00 untuk mengecek kompor. => set_reminder | task=mengecek kompor | time=20:00
+Ingatkan saya menghadiri arisan hari Minggu pukul 2 siang. => set_reminder | task=menghadiri arisan | time=14:00 | date=sunday
+Tolong buatkan pengingat memperpanjang SIM hari ini. => set_reminder | task=memperpanjang SIM | date=today
+Ingatkan saya untuk menjemput Ayah di stasiun pukul setengah enam sore. => set_reminder | task=menjemput Ayah di stasiun | time=17:30
+Kirim pesan ke Andi bahwa saya sudah di lobi. => send_message | recipient=Andi | message=saya sudah di lobi
+Tolong kirim WhatsApp ke Bu Ratna: dokumen sudah saya kirim lewat email. => send_message | recipient=Bu Ratna | message=dokumen sudah saya kirim lewat email | app=whatsapp
+Kirimkan SMS ke Kakak: jangan lupa beli roti. => send_message | recipient=Kakak | message=jangan lupa beli roti | app=sms
+Kirim pesan Telegram kepada Pak Joko bahwa rapat dimulai pukul sembilan. => send_message | recipient=Pak Joko | message=rapat dimulai pukul sembilan | app=telegram
+Beri tahu Lina lewat pesan bahwa saya tidak bisa datang hari ini. => send_message | recipient=Lina | message=saya tidak bisa datang hari ini
+Kirim pesan LINE ke Kevin: selamat ulang tahun. => send_message | recipient=Kevin | message=selamat ulang tahun | app=line
+Tolong kirimkan pesan kepada suami saya: makan malam sudah siap. => send_message | recipient=suami | message=makan malam sudah siap
+Kirim WhatsApp ke grup keluarga bahwa saya sudah sampai di Medan. => send_message | recipient=grup keluarga | message=saya sudah sampai di Medan | app=whatsapp
+Sampaikan pesan ke Bu Dosen bahwa tugas akan saya kumpulkan besok. => send_message | recipient=Bu Dosen | message=tugas akan saya kumpulkan besok
+Kirim SMS ke Pak Satpam: gerbang belakang belum dikunci. => send_message | recipient=Pak Satpam | message=gerbang belakang belum dikunci | app=sms
+Kirim pesan ke Fajar: terima kasih atas bantuannya. => send_message | recipient=Fajar | message=terima kasih atas bantuannya
+Mohon kirim pesan WhatsApp kepada Nenek bahwa kami berangkat sore ini. => send_message | recipient=Nenek | message=kami berangkat sore ini | app=whatsapp
+Kirim pesan kepada tim proyek: presentasi diundur ke hari Kamis. => send_message | recipient=tim proyek | message=presentasi diundur ke hari Kamis
+Telepon Ibu. => make_call | contact=Ibu
+Hubungi Pak Bambang. => make_call | contact=Pak Bambang
+Lakukan panggilan video ke Kakek. => make_call | contact=Kakek | call_type=video
+Tolong teleponkan kantor saya. => make_call | contact=kantor
+Saya ingin menelepon Dokter Rina. => make_call | contact=Dokter Rina
+Panggil Rahmat melalui video. => make_call | contact=Rahmat | call_type=video
+Tolong sambungkan telepon ke Bu Wati. => make_call | contact=Bu Wati
+Lakukan panggilan suara kepada Yudi. => make_call | contact=Yudi | call_type=voice
+Telepon adik saya sekarang. => make_call | contact=adik
+Mulai panggilan video dengan tim pemasaran. => make_call | contact=tim pemasaran | call_type=video
+Tolong hubungi Paman Agus. => make_call | contact=Paman Agus
+Lakukan telepon suara ke Bu Sinta. => make_call | contact=Bu Sinta | call_type=voice
+Bagaimana cuaca hari ini? => get_weather | date=today
+Seperti apa cuaca di Medan besok? => get_weather | location=Medan | date=tomorrow
+Apakah hari ini akan hujan di Bogor? => get_weather | location=Bogor | date=today
+Tampilkan prakiraan cuaca untuk hari Senin. => get_weather | date=monday
+Berapa suhu di Semarang sekarang? => get_weather | location=Semarang
+Bagaimana cuaca di Makassar lusa? => get_weather | location=Makassar | date=day_after_tomorrow
+Cek cuaca Malang hari Jumat. => get_weather | location=Malang | date=friday
+Apakah akan cerah di Bali besok? => get_weather | location=Bali | date=tomorrow
+Bagaimana prakiraan cuaca hari Rabu di Palembang? => get_weather | location=Palembang | date=wednesday
+Informasikan cuaca saat ini. => get_weather
+Apakah saya perlu membawa payung besok? => get_weather | date=tomorrow
+Cuaca di Pontianak hari ini bagaimana? => get_weather | location=Pontianak | date=today
+Putar lagu Indonesia Raya. => play_music | query=Indonesia Raya
+Mainkan lagu dari Noah. => play_music | query=Noah
+Putarkan musik jazz. => play_music | query=jazz
+Tolong putar lagu Kangen dari Dewa 19. => play_music | query=Kangen Dewa 19
+Mainkan album Bintang di Surga. => play_music | query=album Bintang di Surga
+Putar lagu-lagu keroncong. => play_music | query=keroncong
+Saya ingin mendengarkan lagu Iwan Fals. => play_music | query=Iwan Fals
+Mainkan lagu Laskar Pelangi. => play_music | query=Laskar Pelangi
+Putar musik instrumental. => play_music | query=instrumental
+Tolong putarkan lagu Ruang Rindu oleh Letto. => play_music | query=Ruang Rindu Letto
+Mainkan lagu Rayuan Pulau Kelapa. => play_music | query=Rayuan Pulau Kelapa
+Putar lagu Sempurna dari Andra and The Backbone. => play_music | query=Sempurna Andra and The Backbone
+Tunjukkan arah ke Kebun Raya Bogor. => navigate | destination=Kebun Raya Bogor
+Navigasi ke Rumah Sakit Cipto Mangunkusumo. => navigate | destination=Rumah Sakit Cipto Mangunkusumo
+Arahkan saya ke Stasiun Gambir dengan sepeda motor. => navigate | destination=Stasiun Gambir | mode=motorcycle
+Bagaimana cara ke Taman Mini menggunakan transportasi umum? => navigate | destination=Taman Mini | mode=transit
+Tolong pandu saya ke Pantai Kuta. => navigate | destination=Pantai Kuta
+Tunjukkan rute jalan kaki ke Alun-Alun Bandung. => navigate | destination=Alun-Alun Bandung | mode=walking
+Navigasi ke Universitas Indonesia dengan mobil. => navigate | destination=Universitas Indonesia | mode=driving
+Arahkan ke kantor saya. => navigate | destination=kantor
+Saya ingin pergi ke Candi Borobudur, tunjukkan jalannya. => navigate | destination=Candi Borobudur
+Rute tercepat ke Bandara Juanda dengan mengemudi. => navigate | destination=Bandara Juanda | mode=driving
+Tolong arahkan saya ke Pasar Tanah Abang naik KRL. => navigate | destination=Pasar Tanah Abang | mode=transit
+Pandu saya ke rumah Nenek dengan motor. => navigate | destination=rumah Nenek | mode=motorcycle

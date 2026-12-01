@@ -1,0 +1,27 @@
+# TEST SET — formal Indonesian. Frozen before training; never train on these.
+# Format: <command> => <intent> | slot=value | slot=value
+Tolong pasang alarm pukul 05.30 besok pagi. => set_alarm | time=05:30 | date=tomorrow
+Setel alarm jam 7 malam untuk minum obat. => set_alarm | time=19:00 | label=minum obat
+Bangunkan saya pukul setengah enam pada hari Senin. => set_alarm | time=05:30 | date=monday
+Atur pengatur waktu selama 15 menit. => set_timer | duration_seconds=900
+Mohon pasang timer 2 jam untuk memanggang kue. => set_timer | duration_seconds=7200 | label=memanggang kue
+Hitung mundur 45 detik. => set_timer | duration_seconds=45
+Ingatkan saya untuk membayar tagihan listrik besok pukul 10 pagi. => set_reminder | task=membayar tagihan listrik | time=10:00 | date=tomorrow
+Tolong ingatkan saya menjemput anak di sekolah pukul 13.00. => set_reminder | task=menjemput anak di sekolah | time=13:00
+Buat pengingat untuk rapat dengan klien pada hari Kamis pukul 9 pagi. => set_reminder | task=rapat dengan klien | time=09:00 | date=thursday
+Kirim pesan WhatsApp ke Pak Hendra bahwa saya akan terlambat lima belas menit. => send_message | recipient=Pak Hendra | message=saya akan terlambat lima belas menit | app=whatsapp
+Tolong kirimkan SMS kepada Ibu: saya sudah sampai di bandara. => send_message | recipient=Ibu | message=saya sudah sampai di bandara | app=sms
+Kirim pesan ke Dewi, katakan rapatnya ditunda sampai besok. => send_message | recipient=Dewi | message=rapatnya ditunda sampai besok
+Tolong telepon Bapak. => make_call | contact=Bapak
+Lakukan panggilan video dengan Sari. => make_call | contact=Sari | call_type=video
+Tolong lakukan panggilan suara ke Rudi. => make_call | contact=Rudi | call_type=voice
+Bagaimana cuaca di Surabaya hari ini? => get_weather | location=Surabaya | date=today
+Apakah besok akan hujan? => get_weather | date=tomorrow
+Tolong tampilkan prakiraan cuaca Yogyakarta untuk hari Sabtu. => get_weather | location=Yogyakarta | date=saturday
+Putar lagu Bengawan Solo. => play_music | query=Bengawan Solo
+Tolong putarkan album terbaru Raisa. => play_music | query=album terbaru Raisa
+Mainkan lagu-lagu Dewa 19. => play_music | query=Dewa 19
+Tunjukkan rute ke Bandara Soekarno-Hatta. => navigate | destination=Bandara Soekarno-Hatta
+Arahkan saya ke Monas dengan berjalan kaki. => navigate | destination=Monas | mode=walking
+Tolong navigasi ke Stasiun Bandung menggunakan mobil. => navigate | destination=Stasiun Bandung | mode=driving
+Setel timer sepuluh menit untuk merebus telur. => set_timer | duration_seconds=600 | label=merebus telur
