@@ -13,7 +13,7 @@ Runs the whole pipeline on a free Colab **T4**: baseline → LoRA fine-tune → 
 **Runtime → Change runtime type → T4 GPU** before you start. Expected time: ~10 min setup and baselines, ~15–25 min training, ~5 min evaluation."""),
     ("code", "!nvidia-smi --query-gpu=name,memory.total --format=csv"),
     ("md", "## 1. Get the code\nPush this repo to GitHub first, then set `REPO_URL`. (Or upload a zip of the project and unzip it to `/content/project`.)"),
-    ("code", """REPO_URL = "https://github.com/<your-username>/<your-repo>.git"  # <- edit
+    ("code", """REPO_URL = "https://github.com/vvzzen/id-ms-assistant-lora.git"
 MODEL = "Qwen/Qwen3-1.7B"   # any small chat model works, e.g. "google/gemma-3-1b-it"
 RUN = "qwen3-1.7b"
 
