@@ -27,6 +27,7 @@ from src.runtime import DEFAULT_MODEL, pick_device_and_dtype, read_jsonl  # noqa
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=DEFAULT_MODEL)
+    ap.add_argument("--trust-remote-code", action="store_true", help="needed for models with custom code, e.g. LiquidAI/LFM3-1.7B")
     ap.add_argument("--train", default=str(ROOT / "data" / "train.jsonl"))
     ap.add_argument("--out", required=True)
     ap.add_argument("--epochs", type=float, default=3)
@@ -55,7 +56,7 @@ def main() -> None:
     train_rows = read_jsonl(args.train)
     assert not any(r["text"] in test_texts for r in train_rows), "test example found in training data"
 
-    tok = AutoTokenizer.from_pretrained(args.model)
+    tok = AutoTokenizer.from_pretrained(args.model, trust_remote_code=args.trust_remote_code)
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
 
@@ -73,7 +74,7 @@ def main() -> None:
     assert max(lengths) <= args.max_length, "raise --max-length; examples would be truncated"
     print("---- example ----\n" + ds[0]["prompt"] + ds[0]["completion"] + "\n-----------------")
 
-    model = AutoModelForCausalLM.from_pretrained(args.model, dtype=dtype)
+    model = AutoModelForCausalLM.from_pretrained(args.model, dtype=dtype, trust_remote_code=args.trust_remote_code)
 
     steps_per_epoch = math.ceil(len(ds) / (args.batch_size * args.grad_accum))
     total_steps = args.max_steps if args.max_steps > 0 else math.ceil(steps_per_epoch * args.epochs)
