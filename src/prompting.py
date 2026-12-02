@@ -65,14 +65,16 @@ def build_messages(text: str, few_shot: list[dict] | None = None) -> list[dict]:
 def render_prompt(tokenizer, text: str, few_shot: list[dict] | None = None) -> str:
     """Chat-template the prompt, ending with the assistant generation header.
 
-    `enable_thinking=False` switches off Qwen3's reasoning mode; tokenizers whose
-    template doesn't know the flag simply ignore it.
+    `enable_thinking=False` switches off Qwen3/LFM3 reasoning mode, and a fixed
+    `current_date` keeps date-stamping templates deterministic; templates that
+    don't use these variables ignore them.
     """
     return tokenizer.apply_chat_template(
         build_messages(text, few_shot),
         tokenize=False,
         add_generation_prompt=True,
         enable_thinking=False,
+        current_date="2026-01-01",  # templates that stamp today's date (e.g. Aion) stay reproducible
     )
 
 
