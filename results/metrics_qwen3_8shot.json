@@ -1,0 +1,136 @@
+{
+  "overall": {
+    "n": 100,
+    "valid_json": 1.0,
+    "strict_json": 1.0,
+    "intent_acc": 1.0,
+    "slot_recall": 0.7840909090909091,
+    "slot_precision": 0.8117647058823529,
+    "slot_f1": 0.7976878612716763,
+    "exact_match": 0.62
+  },
+  "by_style": {
+    "formal_id": {
+      "n": 25,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.8043478260869565,
+      "slot_precision": 0.8222222222222222,
+      "slot_f1": 0.8131868131868132,
+      "exact_match": 0.64
+    },
+    "jakarta_slang": {
+      "n": 25,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.7073170731707317,
+      "slot_precision": 0.7435897435897436,
+      "slot_f1": 0.725,
+      "exact_match": 0.56
+    },
+    "malay": {
+      "n": 25,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.7777777777777778,
+      "slot_precision": 0.813953488372093,
+      "slot_f1": 0.7954545454545455,
+      "exact_match": 0.64
+    },
+    "code_switch": {
+      "n": 25,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.8409090909090909,
+      "slot_precision": 0.8604651162790697,
+      "slot_f1": 0.8505747126436781,
+      "exact_match": 0.64
+    }
+  },
+  "by_intent": {
+    "set_alarm": {
+      "n": 13,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.76,
+      "slot_precision": 0.6551724137931034,
+      "slot_f1": 0.7037037037037037,
+      "exact_match": 0.46153846153846156
+    },
+    "set_timer": {
+      "n": 13,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.5263157894736842,
+      "slot_precision": 0.7692307692307693,
+      "slot_f1": 0.625,
+      "exact_match": 0.3076923076923077
+    },
+    "set_reminder": {
+      "n": 14,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.65625,
+      "slot_precision": 0.6774193548387096,
+      "slot_f1": 0.6666666666666667,
+      "exact_match": 0.21428571428571427
+    },
+    "send_message": {
+      "n": 12,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.8666666666666667,
+      "slot_precision": 0.8666666666666667,
+      "slot_f1": 0.8666666666666667,
+      "exact_match": 0.75
+    },
+    "make_call": {
+      "n": 12,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.9411764705882353,
+      "slot_precision": 0.9411764705882353,
+      "slot_f1": 0.9411764705882353,
+      "exact_match": 0.9166666666666666
+    },
+    "get_weather": {
+      "n": 12,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.7,
+      "slot_precision": 0.8235294117647058,
+      "slot_f1": 0.7567567567567567,
+      "exact_match": 0.5
+    },
+    "play_music": {
+      "n": 12,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 1.0,
+      "slot_precision": 1.0,
+      "slot_f1": 1.0,
+      "exact_match": 1.0
+    },
+    "navigate": {
+      "n": 12,
+      "valid_json": 1.0,
+      "strict_json": 1.0,
+      "intent_acc": 1.0,
+      "slot_recall": 0.9523809523809523,
+      "slot_precision": 0.9523809523809523,
+      "slot_f1": 0.9523809523809523,
+      "exact_match": 0.9166666666666666
+    }
+  }
+}

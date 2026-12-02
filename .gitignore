@@ -5,3 +5,4 @@ outputs/
 smoke/
 results.zip
 .DS_Store
+*.zip
