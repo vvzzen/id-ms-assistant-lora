@@ -23,6 +23,7 @@ from src.runtime import DEFAULT_MODEL, pick_device_and_dtype, read_jsonl, write_
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=DEFAULT_MODEL)
+    ap.add_argument("--revision", default=None, help="pin a model commit hash (recommended with --trust-remote-code)")
     ap.add_argument("--trust-remote-code", action="store_true", help="needed for models with custom code, e.g. LiquidAI/LFM3-1.7B")
     ap.add_argument("--adapter", default=None, help="path or Hub id of a LoRA adapter")
     ap.add_argument("--data", default=str(ROOT / "data" / "test.jsonl"))
@@ -40,11 +41,11 @@ def main() -> None:
     device, dtype = pick_device_and_dtype()
     print(f"device={device} dtype={dtype} model={args.model} adapter={args.adapter} shots={args.shots}")
 
-    tok = AutoTokenizer.from_pretrained(args.model, trust_remote_code=args.trust_remote_code)
+    tok = AutoTokenizer.from_pretrained(args.model, trust_remote_code=args.trust_remote_code, revision=args.revision)
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
-    model = AutoModelForCausalLM.from_pretrained(args.model, dtype=dtype, trust_remote_code=args.trust_remote_code).to(device)
+    model = AutoModelForCausalLM.from_pretrained(args.model, dtype=dtype, trust_remote_code=args.trust_remote_code, revision=args.revision).to(device)
     if args.adapter:
         from peft import PeftModel
 
