@@ -32,6 +32,8 @@ def main() -> None:
     ap.add_argument("--out", required=True)
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--max-new-tokens", type=int, default=128)
+    ap.add_argument("--no-cache", action="store_true",
+                    help="disable the KV cache (slower); needed for LFM3, whose remote code breaks cached decoding")
     ap.add_argument("--limit", type=int, default=None, help="evenly spaced subset of N rows (smoke tests)")
     args = ap.parse_args()
 
@@ -73,6 +75,7 @@ def main() -> None:
                 **batch,
                 max_new_tokens=args.max_new_tokens,
                 do_sample=False,
+                use_cache=not args.no_cache,
                 temperature=None,
                 top_p=None,
                 top_k=None,
