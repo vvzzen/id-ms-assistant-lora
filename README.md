@@ -13,6 +13,7 @@ Navigasi ke KLIA, saya memandu.               -> {"intent": "navigate", "destina
 
 100-example held-out test set (25 per language style). All runs use the same system prompt and greedy decoding;
 fine-tuned models are evaluated zero-shot. Full tables: [`results/results.md`](results/results.md).
+The Qwen3 adapter is on the Hugging Face Hub: [`vvzzen/qwen3-1.7b-id-ms-assistant-lora`](https://huggingface.co/vvzzen/qwen3-1.7b-id-ms-assistant-lora).
 
 | Model | Valid JSON | Action acc. | Slot acc. | Exact match |
 |---|---|---|---|---|

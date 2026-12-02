@@ -33,7 +33,7 @@ bangunin gw jam 6 besok ya  ->  {{"intent": "set_alarm", "time": "06:00", "date"
 
 8 actions: set_alarm, set_timer, set_reminder, send_message, make_call, get_weather, play_music, navigate.
 Trained on {n_train} examples for {epochs} epochs (rank {rank}, alpha {alpha}).
-Training data was drafted with an LLM (Claude) and reviewed by hand; see the GitHub repo for details.
+Training data was drafted with an LLM (Claude) and reviewed by hand; see the [GitHub repo](https://github.com/vvzzen/id-ms-assistant-lora) for details.
 
 ## Results (100-example held-out test set)
 
@@ -41,7 +41,7 @@ Training data was drafted with an LLM (Claude) and reviewed by hand; see the Git
 
 ## Use
 
-Prompt with the system prompt from `src/prompting.py` in the repo (zero-shot), greedy decoding.
+Prompt with the system prompt from [`src/prompting.py`](https://github.com/vvzzen/id-ms-assistant-lora/blob/main/src/prompting.py) (zero-shot), greedy decoding.
 
 ```python
 from transformers import AutoModelForCausalLM, AutoTokenizer
