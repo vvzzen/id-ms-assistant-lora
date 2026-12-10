@@ -1,0 +1,27 @@
+# V2 TRAIN EXTRA - code-switch.
+set alarm jam setengah 6 pagi tomorrow => set_alarm | time=05:30 | date=tomorrow
+wake me up jam 7 malem ya => set_alarm | time=19:00
+alarm at 9 pm buat call mama => set_alarm | time=21:00 | label=call mama
+set alarm jam 8 malam for meeting online => set_alarm | time=20:00 | label=meeting online
+alarm jam 12 malem for new year countdown => set_alarm | time=00:00 | label=new year countdown
+jam 10 malem remind me to bayar cicilan => set_reminder | task=bayar cicilan | time=22:00
+remind me to jemput Kia in the evening => set_reminder | task=jemput Kia
+can you remind me nanti sore buat cek email => set_reminder | task=cek email
+remind me tomorrow morning buat gym => set_reminder | task=gym | date=tomorrow
+reminder jam setengah 3 siang: call vendor => set_reminder | task=call vendor | time=14:30
+set timer satu setengah jam please => set_timer | duration_seconds=5400
+timer 2 and a half hours buat bake bread => set_timer | duration_seconds=9000 | label=bake bread
+timer sejam setengah, lagi charging laptop => set_timer | duration_seconds=5400 | label=charging laptop
+start timer 15 menit buat pasta => set_timer | duration_seconds=900 | label=pasta
+timer 1 jam 15 menit please => set_timer | duration_seconds=4500
+is it gonna rain ntar sore? => get_weather
+cuaca Bandung this afternoon gimana? => get_weather | location=Bandung | date=today
+weather di Medan besok pagi? => get_weather | location=Medan | date=tomorrow
+play some jazz buat chill => play_music | query=jazz
+play lagu-lagu Hindia please => play_music | query=Hindia
+play some kpop for workout => play_music | query=kpop
+text Andre di telegram: gue udah di lobby => send_message | recipient=Andre | message=gue udah di lobby | app=telegram
+call Mbak Sari please => make_call | contact=Mbak Sari
+video call my bestie Nadia => make_call | contact=Nadia | call_type=video
+navigate to Pondok Indah Mall pake mobil => navigate | destination=Pondok Indah Mall | mode=driving
+directions ke Stasiun Sudirman naik MRT => navigate | destination=Stasiun Sudirman | mode=transit

@@ -1,0 +1,36 @@
+# V2 TRAIN EXTRA - formal Indonesian. Targets: "setengah N" = (N-1):30, part of day -> 24h,
+# "X jam setengah" durations, part of day without a clock time (no time/date slot), purpose phrases.
+# Format: <command> => <intent> | slot=value | slot=value
+Bangunkan saya pukul setengah empat pagi. => set_alarm | time=03:30
+Setel alarm pukul setengah sembilan malam. => set_alarm | time=20:30
+Pasang alarm pukul setengah dua siang untuk rapat. => set_alarm | time=13:30 | label=rapat
+Setel alarm setengah satu dini hari. => set_alarm | time=00:30
+Tolong setel alarm jam 6 sore pada hari Kamis. => set_alarm | time=18:00 | date=thursday
+Setel alarm jam 10 malam untuk mematikan kompor. => set_alarm | time=22:00 | label=mematikan kompor
+Alarm pukul 11 malam ini untuk menelepon kantor pusat. => set_alarm | time=23:00 | date=today | label=menelepon kantor pusat
+Bangunkan saya pukul 12 siang. => set_alarm | time=12:00
+Ingatkan saya membayar tagihan air pukul 8 malam. => set_reminder | task=membayar tagihan air | time=20:00
+Ingatkan saya menyiram tanaman pukul setengah tujuh pagi. => set_reminder | task=menyiram tanaman | time=06:30
+Ingatkan saya untuk menjemput adik nanti sore. => set_reminder | task=menjemput adik
+Tolong ingatkan saya mengangkat cucian siang nanti. => set_reminder | task=mengangkat cucian
+Ingatkan saya rapat dengan klien pukul 1 siang hari Rabu. => set_reminder | task=rapat dengan klien | time=13:00 | date=wednesday
+Pasang timer satu setengah jam. => set_timer | duration_seconds=5400
+Setel timer dua jam setengah untuk memanggang roti. => set_timer | duration_seconds=9000 | label=memanggang roti
+Tolong atur timer satu jam seperempat. => set_timer | duration_seconds=4500
+Pasang timer tiga perempat jam. => set_timer | duration_seconds=2700
+Setel pengatur waktu seperempat jam untuk merebus telur. => set_timer | duration_seconds=900 | label=merebus telur
+Atur timer 90 detik. => set_timer | duration_seconds=90
+Pasang timer 1,5 jam untuk mencuci pakaian. => set_timer | duration_seconds=5400 | label=mencuci pakaian
+Tolong nyalakan timer selama sejam setengah untuk tidur siang. => set_timer | duration_seconds=5400 | label=tidur siang
+Tolong pasang timer dua puluh menit untuk memasak nasi. => set_timer | duration_seconds=1200 | label=memasak nasi
+Bagaimana cuaca di Semarang nanti sore? => get_weather | location=Semarang
+Apakah nanti malam akan turun hujan di Bogor? => get_weather | location=Bogor
+Sore ini di Balikpapan cerah atau berawan? => get_weather | location=Balikpapan | date=today
+Putar musik jazz untuk menemani belajar. => play_music | query=jazz
+Tolong putarkan lagu-lagu Dewa 19. => play_music | query=Dewa 19
+Putar lagu Raisa untuk menemani perjalanan. => play_music | query=Raisa
+Kirim pesan ke Pak Hendra bahwa rapat dimulai pukul 3 sore. => send_message | recipient=Pak Hendra | message=rapat dimulai pukul 3 sore
+Telepon Bu Ratna. => make_call | contact=Bu Ratna
+Lakukan panggilan video ke Kakak. => make_call | contact=Kakak | call_type=video
+Tunjukkan rute ke Pantai Parangtritis. => navigate | destination=Pantai Parangtritis
+Arahkan saya ke Stasiun Tugu naik kereta. => navigate | destination=Stasiun Tugu | mode=transit

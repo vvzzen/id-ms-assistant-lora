@@ -1,0 +1,16 @@
+# V2 DEV (practice test) - formal Indonesian. Used to pick settings; never trained on.
+Setel alarm pukul setengah sebelas malam. => set_alarm | time=22:30
+Bangunkan saya jam 5 sore. => set_alarm | time=17:00
+Setel alarm pukul setengah satu siang. => set_alarm | time=12:30
+Ingatkan saya membeli obat pukul 9 malam hari Jumat. => set_reminder | task=membeli obat | time=21:00 | date=friday
+Ingatkan saya mencuci mobil sore nanti. => set_reminder | task=mencuci mobil
+Ingatkan saya menghadiri arisan besok pukul 4 sore. => set_reminder | task=menghadiri arisan | time=16:00 | date=tomorrow
+Saya butuh timer dua setengah jam. => set_timer | duration_seconds=9000
+Setel timer satu jam dua puluh menit untuk membuat kue. => set_timer | duration_seconds=4800 | label=membuat kue
+Tolong pasang timer tiga puluh detik. => set_timer | duration_seconds=30
+Bagaimana cuaca di Malang lusa? => get_weather | location=Malang | date=day_after_tomorrow
+Apakah akan hujan nanti siang? => get_weather
+Putar lagu Glenn Fredly untuk bersantai. => play_music | query=Glenn Fredly
+Kirim SMS ke Pak RT bahwa saya datang pukul 7 malam. => send_message | recipient=Pak RT | message=saya datang pukul 7 malam | app=sms
+Telepon Om Joko. => make_call | contact=Om Joko
+Arahkan saya ke Candi Prambanan dengan sepeda motor. => navigate | destination=Candi Prambanan | mode=motorcycle

@@ -1,0 +1,30 @@
+# V2 TRAIN EXTRA - Malay. Note Malay "pukul empat setengah" = 04:30 (hour first), unlike Indonesian "setengah 5".
+Kejutkan saya pukul empat setengah pagi. => set_alarm | time=04:30
+Pasang penggera pukul sembilan setengah malam. => set_alarm | time=21:30
+Set penggera pukul 7 malam untuk solat Maghrib. => set_alarm | time=19:00 | label=solat Maghrib
+Pasang penggera pukul 10 malam hari Sabtu. => set_alarm | time=22:00 | date=saturday
+Penggera pukul 2 petang untuk mesyuarat. => set_alarm | time=14:00 | label=mesyuarat
+Esok pagi, kejut saya pada pukul 5 suku. => set_alarm | time=05:15 | date=tomorrow
+Kejutkan saya pukul 12 tengah malam. => set_alarm | time=00:00
+Pasang penggera pukul 1 tengah hari. => set_alarm | time=13:00
+Pukul 11 malam nanti, ingatkan saya telan ubat darah tinggi. => set_reminder | task=telan ubat darah tinggi | time=23:00
+Ingatkan saya angkat kain petang nanti. => set_reminder | task=angkat kain
+Ingatkan saya bayar bil elektrik petang ini. => set_reminder | task=bayar bil elektrik | date=today
+Ingatkan saya hantar dokumen pukul 3 petang hari Isnin. => set_reminder | task=hantar dokumen | time=15:00 | date=monday
+Tolong set pemasa selama sejam setengah untuk bakar kek. => set_timer | duration_seconds=5400 | label=bakar kek
+Saya perlukan pemasa dua jam setengah untuk rebus rendang. => set_timer | duration_seconds=9000 | label=rebus rendang
+Mulakan pemasa satu setengah jam untuk basuh baju. => set_timer | duration_seconds=5400 | label=basuh baju
+Set pemasa 90 saat. => set_timer | duration_seconds=90
+Pasang pemasa suku jam. => set_timer | duration_seconds=900
+Pasang pemasa tiga suku jam untuk masak nasi. => set_timer | duration_seconds=2700 | label=masak nasi
+Set pemasa setengah jam untuk tidur. => set_timer | duration_seconds=1800 | label=tidur
+Pasang pemasa sejam suku. => set_timer | duration_seconds=4500
+Adakah hujan petang nanti di Ipoh? => get_weather | location=Ipoh
+Bagaimana cuaca malam ni di Melaka? => get_weather | location=Melaka | date=today
+Saya nak dengar Ziana Zain sambil memandu. => play_music | query=Ziana Zain
+Mainkan muzik jazz untuk belajar. => play_music | query=jazz
+Hantar mesej kepada Aiman: mesyuarat ditunda ke pukul 4. => send_message | recipient=Aiman | message=mesyuarat ditunda ke pukul 4
+Telefon Mak Cik Rosnah. => make_call | contact=Mak Cik Rosnah
+Saya nak video call dengan abang. => make_call | contact=abang | call_type=video
+Bawa saya ke Pavilion Kuala Lumpur dengan kereta. => navigate | destination=Pavilion Kuala Lumpur | mode=driving
+Saya mahu berjalan kaki ke Dataran Merdeka, tunjukkan jalannya. => navigate | destination=Dataran Merdeka | mode=walking

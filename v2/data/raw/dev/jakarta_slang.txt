@@ -1,0 +1,16 @@
+# V2 DEV (practice test) - Jakarta slang.
+bangunin gw jam setengah 3 pagi, mau nonton bola => set_alarm | time=02:30 | label=nonton bola
+alarm jam 11 malem ya => set_alarm | time=23:00
+alarm setengah 8 malem buat sholat isya => set_alarm | time=19:30 | label=sholat isya
+ingetin gue cuci piring ntar malem => set_reminder | task=cuci piring
+ingetin gw meeting jam 2 siang besok => set_reminder | task=meeting | time=14:00 | date=tomorrow
+ingetin gw jam 9 malem minum vitamin => set_reminder | task=minum vitamin | time=21:00
+timer sejam setengah dong, lagi masak rendang => set_timer | duration_seconds=5400 | label=masak rendang
+setel timer 40 menit => set_timer | duration_seconds=2400
+timer dua jam seperempat => set_timer | duration_seconds=8100
+ntar sore Jakarta ujan gak sih? => get_weather | location=Jakarta
+besok Bogor panas gak? => get_weather | location=Bogor | date=tomorrow
+puterin Tulus dong buat nemenin nyetir => play_music | query=Tulus
+wa si Rudi, bilang gw otw => send_message | recipient=Rudi | message=gw otw | app=whatsapp
+telponin Bang Jago => make_call | contact=Bang Jago
+anterin gw ke Stasiun Manggarai jalan kaki => navigate | destination=Stasiun Manggarai | mode=walking

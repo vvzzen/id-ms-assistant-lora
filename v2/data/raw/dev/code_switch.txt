@@ -1,0 +1,16 @@
+# V2 DEV (practice test) - code-switch.
+tomorrow pagi set alarm setengah 9 ya => set_alarm | time=08:30 | date=tomorrow
+wake me up jam 10 malem => set_alarm | time=22:00
+set alarm jam 7 malem buat dinner => set_alarm | time=19:00 | label=dinner
+ingetin buy tiket konser jam 8 malam => set_reminder | task=buy tiket konser | time=20:00
+remind me buat nyiram in the evening => set_reminder | task=nyiram
+reminder setengah 5 sore: jemput Raka => set_reminder | task=jemput Raka | time=16:30
+timer sejam setengah please => set_timer | duration_seconds=5400
+set timer 2 jam 30 menit buat laundry => set_timer | duration_seconds=9000 | label=laundry
+is it hot di Surabaya tomorrow? => get_weather | location=Surabaya | date=tomorrow
+weather ntar malem gimana? => get_weather
+play some acoustic buat santai => play_music | query=acoustic
+send message ke Tante Mira: happy birthday tante! => send_message | recipient=Tante Mira | message=happy birthday tante!
+call Pak Bos sekarang => make_call | contact=Pak Bos
+video call Kak Laras dong => make_call | contact=Kak Laras | call_type=video
+navigate ke Bandara Juanda by motor => navigate | destination=Bandara Juanda | mode=motorcycle

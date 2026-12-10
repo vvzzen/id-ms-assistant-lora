@@ -1,0 +1,32 @@
+# V2 TRAIN EXTRA - Jakarta slang. Same targets as formal_id.txt.
+alarm jam setengah 4 pagi ya, mau ngejar pesawat => set_alarm | time=03:30 | label=ngejar pesawat
+bangunin gue setengah 7 => set_alarm | time=06:30
+setel alarm jam setengah 10 malem => set_alarm | time=21:30
+pasangin alarm jam 6 sore buat buka puasa => set_alarm | time=18:00 | label=buka puasa
+alarm jam 9 malem dong, mau nelpon pacar => set_alarm | time=21:00 | label=nelpon pacar
+bangunin gw jam 1 siang ya => set_alarm | time=13:00
+alarm jam 12 malem buat nonton premier => set_alarm | time=00:00 | label=nonton premier
+ingetin gw jemput nyokap jam 10 malem => set_reminder | task=jemput nyokap | time=22:00
+ntar malem jam 8 ingetin gue bayar kosan => set_reminder | task=bayar kosan | time=20:00
+ntar sore ingetin gw ambil paket di pos satpam => set_reminder | task=ambil paket di pos satpam
+ingetin gue ngecek oven ntar siang => set_reminder | task=ngecek oven
+ingetin gw setengah 9 malem nonton webinar => set_reminder | task=nonton webinar | time=20:30
+timer sejam ya buat ngecas hp => set_timer | duration_seconds=3600 | label=ngecas hp
+pasang timer 2 jam setengah dong => set_timer | duration_seconds=9000
+timer satu setengah jam, lagi ngerebus daging => set_timer | duration_seconds=5400 | label=ngerebus daging
+setel timer sejam seperempat => set_timer | duration_seconds=4500
+timer setengah jam aja => set_timer | duration_seconds=1800
+timer 45 menit buat nyuci baju => set_timer | duration_seconds=2700 | label=nyuci baju
+timer 3 jam setengah, lagi slow cook => set_timer | duration_seconds=12600 | label=slow cook
+pasangin timer sejam lima belas menit => set_timer | duration_seconds=4500
+ujan gak ntar malem di Depok? => get_weather | location=Depok
+cuaca ntar siang gimana? => get_weather
+sore ini Tangerang hujan gak? => get_weather | location=Tangerang | date=today
+puterin lofi buat belajar dong => play_music | query=lofi
+setelin lagu-lagu Noah => play_music | query=Noah
+mau dengerin dangdut buat nemenin masak => play_music | query=dangdut
+chat Rina lewat wa, bilang meetingnya mundur jam 4 => send_message | recipient=Rina | message=meetingnya mundur jam 4 | app=whatsapp
+telpon si Bayu dong => make_call | contact=Bayu
+vidcall nyokap sekarang => make_call | contact=nyokap | call_type=video
+arahin gue ke Pasar Senen, gue bawa motor => navigate | destination=Pasar Senen | mode=motorcycle
+arahin ke kosan Dimas => navigate | destination=kosan Dimas

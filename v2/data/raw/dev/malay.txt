@@ -1,0 +1,16 @@
+# V2 DEV (practice test) - Malay.
+Saya mahu bangun pukul lima setengah pagi, pasang penggera. => set_alarm | time=05:30
+Pasang penggera pukul 8 malam esok. => set_alarm | time=20:00 | date=tomorrow
+Kejutkan saya pukul 3 petang hari Ahad. => set_alarm | time=15:00 | date=sunday
+Penggera pukul 11 malam untuk tutup lampu. => set_alarm | time=23:00 | label=tutup lampu
+Ingatkan saya bayar sewa rumah pukul 9 malam. => set_reminder | task=bayar sewa rumah | time=21:00
+Ingatkan saya jemput anak petang nanti. => set_reminder | task=jemput anak
+Set pemasa sejam setengah untuk kukus ikan. => set_timer | duration_seconds=5400 | label=kukus ikan
+Pasang pemasa 45 minit. => set_timer | duration_seconds=2700
+Set pemasa suku jam untuk teh. => set_timer | duration_seconds=900 | label=teh
+Adakah hujan di Johor Bahru lusa? => get_weather | location=Johor Bahru | date=day_after_tomorrow
+Cuaca petang ni di Klang macam mana? => get_weather | location=Klang | date=today
+Pasang lagu Sudirman Arshad. => play_music | query=Sudirman Arshad
+Hantar WhatsApp kepada Farah: saya sudah sampai. => send_message | recipient=Farah | message=saya sudah sampai | app=whatsapp
+Telefon Pak Long. => make_call | contact=Pak Long
+Bawa saya ke KL Sentral naik LRT. => navigate | destination=KL Sentral | mode=transit
