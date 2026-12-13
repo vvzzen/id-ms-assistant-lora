@@ -51,6 +51,44 @@ v2 train is now 567 examples. Notebook section A3 trains epochs 4, rank 32 over 
 Training note: newer Colab PyTorch reports bf16 as supported on the T4, but training then crashes, so
 `src/runtime.py` now picks bf16 only on GPUs with compute capability 8.0 or higher (fp16 on the T4, as in v1).
 
+## Round 2 results
+
+Epochs 4, rank 32, 567 training examples. The frozen test set was run once, for this setting only.
+
+| Seed | Dev (60) | Test (100) |
+|---|---|---|
+| 42 | 90% | 100% |
+| 43 | 92% | 99% |
+| 44 | 95% | 100% |
+| **Mean** | **92%** | **99.7%** |
+| v1 adapter, for reference | 60% | 91% |
+
+The dev mean is the fairer number (see the honesty notes). The one test miss (seed 43) is a Malay `set_timer`.
+
+## Quantized (MLX)
+
+`scripts/quant_eval.py` merges the seed-44 adapter (best on dev) into Qwen3-1.7B, converts it with `mlx_lm.convert`
+at three settings, and scores each with greedy decoding, with and without schema-constrained decoding (only tokens
+that keep the output a valid prefix of a schema-valid action object). Run on Colab with the `mlx[cuda]` wheel.
+As a check that Colab's MLX numbers match the Mac, v1's merged model at v1's on-device setting (4-bit, group size 64)
+scores 75% on the test set on Colab, the same as on the M1.
+
+| Model | Size | Dev (60) | Test (100) |
+|---|---|---|---|
+| v1, 4-bit g64 | | | 75% |
+| v2, bf16 adapter (seed 44) | 3.4 GB | 95% | 100% |
+| v2, 8-bit g64 | 1.84 GB | 93% | 100% |
+| v2, 4-bit g32 | 1.09 GB | 90% | 99% |
+| v2, 4-bit g64 | ~1.0 GB | 82% | not run |
+
+- The setting was chosen on dev (4-bit g32: smallest model above 85%); the test set was run only for 4-bit g32 and
+  8-bit (8-bit as a reference).
+- Constrained decoding changed no score: v2 produced invalid JSON once in 360 dev outputs (4-bit g64), against 11
+  invalid outputs out of 100 for v1 at 4-bit. The extra data fixed what the constraint was meant to fix. The constraint
+  is still a cheap guard for the app.
+- Group size 32 instead of 64 is worth 8 points on dev for ~0.1 GB.
+- Not yet checked on the M1 itself or in the Swift app; Colab's CUDA kernels and Metal may differ slightly.
+
 ## Honesty notes
 
 - The error classes were found by reading v1's **test** failures. The new examples were written from the classes,
