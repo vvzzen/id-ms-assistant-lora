@@ -1,0 +1,12 @@
+# V2 TRAIN EXTRA 2 - code-switch.
+wake me up setengah 10 pagi => set_alarm | time=09:30
+set alarm setengah 8 malem for gym => set_alarm | time=19:30 | label=gym
+alarm setengah 11 tonight please => set_alarm | time=22:30 | date=today
+remind me setengah 4 sore buat call client => set_reminder | task=call client | time=15:30
+remind me to minum obat setengah 9 malam => set_reminder | task=minum obat | time=20:30
+set alarm jam setengah 1 siang for lunch meeting => set_alarm | time=12:30 | label=lunch meeting
+remind me setengah 12 siang buat order makan => set_reminder | task=order makan | time=11:30
+timer 1 jam 40 menit please => set_timer | duration_seconds=6000
+set timer 2 jam 35 menit buat roast chicken => set_timer | duration_seconds=9300 | label=roast chicken
+timer sejam lima menit for the laundry => set_timer | duration_seconds=3900 | label=laundry
+start timer 3 jam 20 menit => set_timer | duration_seconds=12000

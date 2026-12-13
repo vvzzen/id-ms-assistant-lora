@@ -28,6 +28,29 @@ v1 (Qwen3-1.7B + LoRA) scored 91% exact match. Of its 9 failures:
 - `notebooks/v2_pipeline.ipynb`: Colab T4. Part A runs the dev set only (v1 adapter, then v2 data over 3 seeds
   and a small grid of epochs and rank). Part B scores the chosen setting on the test set once, over 3 seeds.
 
+## Dev-set results, round 1 (60 examples)
+
+| Run | Exact match |
+|---|---|
+| v1 adapter | 60% |
+| v2 data, 3 epochs, rank 16, seeds 42 / 43 / 44 | 80% / 80% / 78% |
+| v2 data, 2 epochs, rank 16 | 67% |
+| v2 data, 4 epochs, rank 16 | 87% |
+| v2 data, 3 epochs, rank 32 | 88% |
+
+Seeds move the score about 2 points; more epochs or a higher rank move it 7 to 20, so longer or wider training is a
+real gain. Durations like *sejam setengah* are fixed. Indonesian *setengah N* still fails in every run (*setengah
+sebelas malam* → 21:30, *setengah 9* → 07:30), as do compound durations (*1 jam 20 menit*, *2 jam seperempat*).
+
+## Round 2
+
+`data/raw/train_extra2/`: 48 more examples for *setengah N* across hours and parts of day, Malay *pukul N setengah*,
+and compound durations. Quantities that appear in the dev set were avoided so the dev score stays a fair check.
+v2 train is now 567 examples. Notebook section A3 trains epochs 4, rank 32 over 3 seeds.
+
+Training note: newer Colab PyTorch reports bf16 as supported on the T4, but training then crashes, so
+`src/runtime.py` now picks bf16 only on GPUs with compute capability 8.0 or higher (fp16 on the T4, as in v1).
+
 ## Honesty notes
 
 - The error classes were found by reading v1's **test** failures. The new examples were written from the classes,

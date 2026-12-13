@@ -3,6 +3,7 @@
     python v2/scripts/build_v2.py
 
 v2 train = v1 train (data/train.jsonl, unchanged) + v2/data/raw/train_extra/*.txt
+           + v2/data/raw/train_extra2/*.txt (round 2: setengah N, compound durations)
 v2 dev   = v2/data/raw/dev/*.txt  (used to choose settings; never trained on)
 test     = data/test.jsonl, frozen v1 test set; this script only checks its hash.
 
@@ -66,6 +67,8 @@ def main() -> None:
     test = read_jsonl(ROOT / "data" / "test.jsonl")
     train_v1 = read_jsonl(ROOT / "data" / "train.jsonl")
     extra = load(V2 / "data" / "raw" / "train_extra", "v2x")
+    if (V2 / "data" / "raw" / "train_extra2").exists():  # round 2, added after the first dev results
+        extra += load(V2 / "data" / "raw" / "train_extra2", "v2y")
     dev = load(V2 / "data" / "raw" / "dev", "dev")
 
     seen: dict[str, str] = {}

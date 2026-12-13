@@ -1,0 +1,11 @@
+# V2 TRAIN EXTRA 2 - Malay. Malay puts the hour first: "pukul sepuluh setengah" = 10:30.
+Kejutkan saya pukul sepuluh setengah pagi. => set_alarm | time=10:30
+Pasang penggera pukul lapan setengah malam. => set_alarm | time=20:30
+Ingatkan saya ambil anak pukul dua setengah petang. => set_reminder | task=ambil anak | time=14:30
+Ingatkan saya kunci pagar pukul sebelas setengah malam. => set_reminder | task=kunci pagar | time=23:30
+Penggera pukul enam setengah petang untuk berbuka. => set_alarm | time=18:30 | label=berbuka
+Pasang pemasa satu jam empat puluh minit. => set_timer | duration_seconds=6000
+Set pemasa dua jam sepuluh minit untuk rebus sup. => set_timer | duration_seconds=7800 | label=rebus sup
+Mulakan pemasa tiga jam suku. => set_timer | duration_seconds=11700
+Pasang pemasa sejam lima belas minit. => set_timer | duration_seconds=4500
+Set pemasa dua jam empat puluh lima minit. => set_timer | duration_seconds=9900

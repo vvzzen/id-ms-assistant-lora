@@ -1,0 +1,14 @@
+# V2 TRAIN EXTRA 2 - Jakarta slang.
+bangunin gw setengah 9 ya => set_alarm | time=08:30
+alarm setengah 10 malem dong => set_alarm | time=21:30
+pasangin alarm setengah 12 malem, mau nonton final => set_alarm | time=23:30 | label=nonton final
+alarm jam setengah 2 siang buat jemput adek => set_alarm | time=13:30 | label=jemput adek
+bangunin gue setengah 5 sore => set_alarm | time=16:30
+ingetin gw setengah 7 malem beliin martabak => set_reminder | task=beliin martabak | time=18:30
+ingetin gue jam setengah 11 siang absen online => set_reminder | task=absen online | time=10:30
+ingetin gw setengah 12 siang bayar listrik => set_reminder | task=bayar listrik | time=11:30
+timer sejam dua puluh lima menit ya => set_timer | duration_seconds=5100
+pasang timer 2 jam 45 menit buat ngungkep ayam => set_timer | duration_seconds=9900 | label=ngungkep ayam
+timer sejam sepuluh menit dong => set_timer | duration_seconds=4200
+timer 3 jam seperempat, lagi nyuci karpet => set_timer | duration_seconds=11700 | label=nyuci karpet
+setel timer 1 jam 50 menit => set_timer | duration_seconds=6600

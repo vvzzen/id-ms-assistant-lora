@@ -1,0 +1,16 @@
+# V2 TRAIN EXTRA 2 - formal Indonesian. Round 2 after the dev results: "setengah N" = (N-1):30 across every hour
+# and part of day, and compound durations (X jam Y menit, X jam seperempat).
+Bangunkan saya pukul setengah dua belas siang. => set_alarm | time=11:30
+Setel alarm pukul setengah sepuluh pagi. => set_alarm | time=09:30
+Setel alarm setengah tujuh malam untuk makan malam. => set_alarm | time=18:30 | label=makan malam
+Bangunkan saya pukul setengah dua belas malam. => set_alarm | time=23:30
+Pasang alarm pukul setengah tiga sore. => set_alarm | time=14:30
+Ingatkan saya menelepon nenek pukul setengah sembilan pagi. => set_reminder | task=menelepon nenek | time=08:30
+Ingatkan saya mengunci pintu pukul setengah sepuluh malam. => set_reminder | task=mengunci pintu | time=21:30
+Ingatkan saya menjemput Dina pukul setengah lima sore hari Selasa. => set_reminder | task=menjemput Dina | time=16:30 | date=tuesday
+Tolong bangunkan saya jam setengah sebelas pagi besok. => set_alarm | time=10:30 | date=tomorrow
+Pasang timer satu jam empat puluh lima menit. => set_timer | duration_seconds=6300
+Atur timer dua jam sepuluh menit untuk merebus kaldu. => set_timer | duration_seconds=7800 | label=merebus kaldu
+Setel timer tiga jam seperempat. => set_timer | duration_seconds=11700
+Tolong pasang timer satu jam lima menit. => set_timer | duration_seconds=3900
+Pasang timer empat puluh menit tiga puluh detik. => set_timer | duration_seconds=2430

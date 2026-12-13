@@ -13,7 +13,7 @@ def pick_device_and_dtype():
 
     if torch.cuda.is_available():
         # T4 (compute capability 7.5) has no bf16 -> fp16. Ampere+ -> bf16.
-        bf16 = torch.cuda.is_bf16_supported()
+        bf16 = torch.cuda.get_device_capability()[0] >= 8  # is_bf16_supported() is True on T4 in newer torch (emulated), but training fails
         return "cuda", (torch.bfloat16 if bf16 else torch.float16)
     if torch.backends.mps.is_available():
         return "mps", torch.float16

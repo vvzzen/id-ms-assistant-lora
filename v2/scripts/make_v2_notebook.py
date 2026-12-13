@@ -63,13 +63,28 @@ runs = ["v1_adapter=" + f"{SAVE}/v1_adapter.jsonl"] + [f"{n}={SAVE}/{n}/dev.json
 !cp -r v2/results/dev {SAVE}/dev_results
 from IPython.display import Markdown
 Markdown(open("v2/results/dev/results.md").read())"""),
+    ("md", """### A3. Round 2 data (setengah N, compound durations): epochs 4, rank 32, 3 seeds
+Added after A2's dev results showed *setengah N* and mixed durations still failing. Rebuilds the data first."""),
+    ("code", """!python v2/scripts/build_v2.py | tail -1
+RUNS2 = [("r2_e4_r32_s42", 4, 32, 42), ("r2_e4_r32_s43", 4, 32, 43), ("r2_e4_r32_s44", 4, 32, 44)]
+for name, ep, rank, seed in RUNS2:
+    if os.path.exists(f"{SAVE}/{name}/dev.jsonl"):
+        print("skip", name); continue
+    out = f"outputs/v2-{name}"
+    !python scripts/train_lora.py --model {MODEL} --train v2/data/train.jsonl --epochs {ep} --rank {rank} --alpha {2*rank} --batch-size 8 --grad-accum 2 --seed {seed} --out {out}
+    !python scripts/predict.py --model {MODEL} --adapter {out} --data v2/data/dev.jsonl --out {out}/dev.jsonl
+    shutil.copytree(out, f"{SAVE}/{name}", dirs_exist_ok=True)
+runs = ["v1_adapter=" + f"{SAVE}/v1_adapter.jsonl"] + [f"{n}={SAVE}/{n}/dev.jsonl" for n, *_ in RUNS + RUNS2 if os.path.exists(f"{SAVE}/{n}/dev.jsonl")]
+!python scripts/evaluate.py {" ".join(runs)} --out-dir v2/results/dev
+!cp -r v2/results/dev {SAVE}/dev_results
+print(open("v2/results/dev/results.md").read().split("## Valid JSON")[0])"""),
     ("md", """## Part B. Frozen test set (run once, after choosing in Part A)
 Set `CHOSEN` to a setting from Part A. Its 3 seeds are scored on the test set; report the mean and the spread, not the best seed."""),
-    ("code", """CHOSEN = (3, 16)   # (epochs, rank) <- set from the dev results
-ep, rank = CHOSEN
+    ("code", """CHOSEN = ("r2_", 4, 32)   # (data round prefix, epochs, rank) <- set from the dev results
+prefix, ep, rank = CHOSEN
 names = []
 for seed in (42, 43, 44):
-    name = f"e{ep}_r{rank}_s{seed}"
+    name = f"{prefix}e{ep}_r{rank}_s{seed}"
     src = f"{SAVE}/{name}"
     if not os.path.exists(f"{src}/adapter_model.safetensors"):
         !python scripts/train_lora.py --model {MODEL} --train v2/data/train.jsonl --epochs {ep} --rank {rank} --alpha {2*rank} --batch-size 8 --grad-accum 2 --seed {seed} --out {src}
@@ -78,7 +93,7 @@ for seed in (42, 43, 44):
 !mkdir -p v2/results/test
 !python scripts/evaluate.py {" ".join(names)} --out-dir v2/results/test
 !cp -r v2/results/test {SAVE}/test_results
-Markdown(open("v2/results/test/results.md").read())"""),
+print(open("v2/results/test/results.md").read())"""),
     ("code", """!zip -qr v2_results.zip v2/results
 from google.colab import files
 files.download("v2_results.zip")"""),
