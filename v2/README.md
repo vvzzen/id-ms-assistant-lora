@@ -89,6 +89,16 @@ scores 75% on the test set on Colab, the same as on the M1.
 - Group size 32 instead of 64 is worth 8 points on dev for ~0.1 GB.
 - Not yet checked on the M1 itself or in the Swift app; Colab's CUDA kernels and Metal may differ slightly.
 
+## Where things live
+
+- `results/dev/`: predictions and scores for every dev run (`results.md` has all tables), with each run's
+  `training_meta_*.json`.
+- `results/test/`: the frozen test predictions and scores for the chosen setting, 3 seeds.
+- `results/quant/`: MLX predictions on dev and test, plain and constrained (`_c`), and `test_scores.txt`.
+- Adapter (seed 44): [vvzzen/qwen3-1.7b-id-ms-assistant-lora-v2](https://huggingface.co/vvzzen/qwen3-1.7b-id-ms-assistant-lora-v2).
+- On-device model, MLX 4-bit group size 32: [vvzzen/qwen3-1.7b-id-ms-assistant-v2-mlx-4bit](https://huggingface.co/vvzzen/qwen3-1.7b-id-ms-assistant-v2-mlx-4bit).
+- The other 8 adapters from the grid are not published; they only matter for re-checking the dev table.
+
 ## Honesty notes
 
 - The error classes were found by reading v1's **test** failures. The new examples were written from the classes,

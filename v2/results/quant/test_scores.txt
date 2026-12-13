@@ -1,0 +1,53 @@
+# Results
+
+Test set: 100 examples.
+
+## Overall
+
+| Run | Valid JSON | Action acc. | Slot acc. | Slot F1 | Exact match |
+|---|---|---|---|---|---|
+| v1_q4g64 | 89% | 89% | 83% | 86% | 75% |
+| v2_q4g32 | 100% | 100% | 99% | 99% | 99% |
+| v2_q8g64 | 100% | 100% | 100% | 100% | 100% |
+
+## Valid JSON by language style
+
+| Run | Formal Indonesian | Jakarta slang | Malay | Code-switch |
+|---|---|---|---|---|
+| v1_q4g64 | 80% | 92% | 92% | 92% |
+| v2_q4g32 | 100% | 100% | 100% | 100% |
+| v2_q8g64 | 100% | 100% | 100% | 100% |
+
+## Action accuracy by language style
+
+| Run | Formal Indonesian | Jakarta slang | Malay | Code-switch |
+|---|---|---|---|---|
+| v1_q4g64 | 80% | 92% | 92% | 92% |
+| v2_q4g32 | 100% | 100% | 100% | 100% |
+| v2_q8g64 | 100% | 100% | 100% | 100% |
+
+## Slot accuracy by language style
+
+| Run | Formal Indonesian | Jakarta slang | Malay | Code-switch |
+|---|---|---|---|---|
+| v1_q4g64 | 78% | 78% | 89% | 86% |
+| v2_q4g32 | 98% | 100% | 100% | 100% |
+| v2_q8g64 | 100% | 100% | 100% | 100% |
+
+## Exact match by language style
+
+| Run | Formal Indonesian | Jakarta slang | Malay | Code-switch |
+|---|---|---|---|---|
+| v1_q4g64 | 72% | 60% | 88% | 80% |
+| v2_q4g32 | 96% | 100% | 100% | 100% |
+| v2_q8g64 | 100% | 100% | 100% | 100% |
+
+## Exact match by action
+
+| Run | set_alarm | set_timer | set_reminder | send_message | make_call | get_weather | play_music | navigate |
+|---|---|---|---|---|---|---|---|---|
+| v1_q4g64 | 69% | 77% | 79% | 100% | 92% | 50% | 83% | 50% |
+| v2_q4g32 | 92% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| v2_q8g64 | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+
+Slot acc. = share of gold slots (time, date, recipient, ...) predicted correctly. Structured slots need an exact match; free-text slots need token F1 >= 0.8. Exact match = right action, every slot right, no extra slots.
